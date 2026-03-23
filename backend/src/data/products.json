@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Noise-Cancelling Headphones",
+    "price": 2999,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Premium over-ear headphones with 30-hour battery life and active noise cancellation.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+  },
+  {
+    "id": "2",
+    "name": "Mechanical Keyboard",
+    "price": 4599,
+    "category": "electronics",
+    "rating": 4.8,
+    "stock": 8,
+    "description": "TKL layout with Cherry MX Brown switches. USB-C, RGB backlit.",
+    "image": "https://images.unsplash.com/photo-1595225476474-57e696d5f1fd?w=400"
+  },
+  {
+    "id": "3",
+    "name": "Minimalist Leather Wallet",
+    "price": 799,
+    "category": "accessories",
+    "rating": 4.3,
+    "stock": 42,
+    "description": "Slim bifold wallet. Genuine full-grain leather, holds 6 cards.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "4",
+    "name": "Running Shoes",
+    "price": 3499,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "Lightweight with responsive foam sole. Available in sizes 6–13.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": "5",
+    "name": "Stainless Steel Water Bottle",
+    "price": 649,
+    "category": "lifestyle",
+    "rating": 4.7,
+    "stock": 60,
+    "description": "1L double-walled insulated bottle. Keeps cold 24h, hot 12h.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"
+  },
+  {
+    "id": "6",
+    "name": "Desk Lamp with USB Charging",
+    "price": 1299,
+    "category": "lifestyle",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "LED with 5 colour temperatures, touch dimmer, and USB-A port.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400"
+  },
+  {
+    "id": "7",
+    "name": "Yoga Mat",
+    "price": 999,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "6mm thick non-slip TPE mat with carrying strap. 183 x 61cm.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "8",
+    "name": "Ceramic Coffee Mug Set",
+    "price": 549,
+    "category": "lifestyle",
+    "rating": 4.2,
+    "stock": 50,
+    "description": "Set of 2 handcrafted 350ml mugs. Microwave and dishwasher safe.",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"
+  }
+]
