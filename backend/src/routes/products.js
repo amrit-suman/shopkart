@@ -1,22 +1,11 @@
 // backend/src/routes/products.js
 import { Router } from "express";
-import { readFileSync } from "fs";
-import { fileURLToPath } from "url";
-import { dirname, join } from "path";
+import products from "../data/inventory.js";
 import { AppError } from "../middleware/errorHandler.js";
 
 const router = Router();
 
-// Resolve path to products.json relative to this file
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-const productsPath = join(__dirname, "../data/products.json");
-
-// Load products once at startup — no DB query needed
-const products = JSON.parse(readFileSync(productsPath, "utf-8"));
-
 // GET /api/products
-// Supports: ?category=electronics  ?search=keyboard  ?sort=price_asc
 router.get("/", (req, res) => {
   const { category, search, sort } = req.query;
   let result = [...products];
@@ -41,6 +30,12 @@ router.get("/", (req, res) => {
   res.json({ success: true, count: result.length, data: result });
 });
 
+// GET /api/products/categories/list
+router.get("/categories/list", (req, res) => {
+  const categories = [...new Set(products.map((p) => p.category))];
+  res.json({ success: true, data: categories });
+});
+
 // GET /api/products/:id
 router.get("/:id", (req, res, next) => {
   const product = products.find((p) => p.id === req.params.id);
@@ -52,12 +47,6 @@ router.get("/:id", (req, res, next) => {
   }
 
   res.json({ success: true, data: product });
-});
-
-// GET /api/products/categories/list
-router.get("/categories/list", (req, res) => {
-  const categories = [...new Set(products.map((p) => p.category))];
-  res.json({ success: true, data: categories });
 });
 
 export default router;

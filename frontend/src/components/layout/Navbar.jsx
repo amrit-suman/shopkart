@@ -1,6 +1,6 @@
 // frontend/src/components/layout/Navbar.jsx
 import { Link, useNavigate } from "react-router-dom";
-import { useCart } from "../../context/CartContext.jsx";
+import { useCart } from "../../hooks/useCart.js";
 import styles from "./Navbar.module.css";
 
 export default function Navbar() {

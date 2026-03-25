@@ -1,17 +1,9 @@
 // backend/src/routes/cart.js
 import { Router } from "express";
-import { readFileSync } from "fs";
-import { fileURLToPath } from "url";
-import { dirname, join } from "path";
+import products from "../data/inventory.js";
 import { AppError } from "../middleware/errorHandler.js";
 
 const router = Router();
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-const products = JSON.parse(
-  readFileSync(join(__dirname, "../data/products.json"), "utf-8"),
-);
 
 const COOKIE_NAME = "shopkart_cart";
 const COOKIE_OPTIONS = {

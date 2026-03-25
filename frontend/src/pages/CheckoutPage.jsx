@@ -1,8 +1,8 @@
 // frontend/src/pages/CheckoutPage.jsx
-import { useState, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { useState } from "react";
+import { useNavigate, Navigate } from "react-router-dom";
 import axios from "axios";
-import { useCart } from "../context/CartContext.jsx";
+import { useCart } from "../hooks/useCart.js";
 import { formatPrice } from "../utils/formatPrice.js";
 import styles from "./CheckoutPage.module.css";
 
@@ -16,14 +16,13 @@ export default function CheckoutPage() {
   const [error, setError] = useState("");
   const [orderPlaced, setOrderPlaced] = useState(false);
 
-  // Only redirect away if cart is empty AND no order has been placed yet
-  // This prevents the race condition where clearCart() triggers this guard
-  // before navigate('/order-success') completes
-  useEffect(() => {
-    if (cartItems.length === 0 && !orderPlaced) {
-      navigate("/");
-    }
-  }, []); // empty deps — only runs once on mount, not on every cart change
+  // If cart is empty and no order has been placed, redirect to home.
+  // Using <Navigate> component instead of useEffect avoids the
+  // exhaustive-deps ESLint warning and is the recommended React Router pattern
+  // for conditional redirects during render.
+  if (cartItems.length === 0 && !orderPlaced) {
+    return <Navigate to="/" replace />;
+  }
 
   const handleChange = (e) =>
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -38,12 +37,10 @@ export default function CheckoutPage() {
         withCredentials: true,
       });
 
-      // Mark order as placed BEFORE clearing cart
-      // so the useEffect guard above doesn't fire
+      // Set orderPlaced BEFORE clearCart so the redirect guard
+      // above does not fire when cart empties
       setOrderPlaced(true);
-
       await clearCart();
-
       navigate(`/order-success?orderId=${data.data.id}`);
     } catch (err) {
       setError(err.response?.data?.error || "Failed to place order");
@@ -51,8 +48,6 @@ export default function CheckoutPage() {
       setSubmitting(false);
     }
   };
-
-  if (cartItems.length === 0 && !orderPlaced) return null;
 
   return (
     <main className="container">

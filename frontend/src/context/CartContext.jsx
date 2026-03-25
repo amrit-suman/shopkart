@@ -8,11 +8,11 @@ import {
 } from "react";
 import axios from "axios";
 
-const CartContext = createContext(null);
+export const CartContext = createContext(null);
 
 const API = axios.create({
   baseURL: import.meta.env.VITE_API_URL || "http://localhost:3001",
-  withCredentials: true, // CRITICAL — sends cookies with every request
+  withCredentials: true,
 });
 
 export function CartProvider({ children }) {
@@ -21,24 +21,21 @@ export function CartProvider({ children }) {
   const [loading, setLoading] = useState(false);
   const [notification, setNotification] = useState(null);
 
-  // Show a temporary toast notification
   const notify = (message, type = "success") => {
     setNotification({ message, type });
     setTimeout(() => setNotification(null), 3000);
   };
 
-  // Fetch current cart from backend (reads cookie)
   const fetchCart = useCallback(async () => {
     try {
       const { data } = await API.get("/api/cart");
       setCartItems(data.data.items);
       setCartTotal(data.data.total);
-    } catch (err) {
-      console.error("Failed to fetch cart:", err);
+    } catch (_err) {
+      // cart fetch failing silently is acceptable on first load
     }
   }, []);
 
-  // Load cart on first render
   useEffect(() => {
     fetchCart();
   }, [fetchCart]);
@@ -78,7 +75,7 @@ export function CartProvider({ children }) {
       await API.delete("/api/cart/clear");
       setCartItems([]);
       setCartTotal(0);
-    } catch (err) {
+    } catch (_err) {
       notify("Failed to clear cart", "error");
     }
   };
@@ -102,11 +99,4 @@ export function CartProvider({ children }) {
       {children}
     </CartContext.Provider>
   );
-}
-
-// Custom hook — components call useCart() instead of useContext(CartContext)
-export function useCart() {
-  const context = useContext(CartContext);
-  if (!context) throw new Error("useCart must be used inside CartProvider");
-  return context;
 }

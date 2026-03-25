@@ -1,21 +1,15 @@
 // backend/src/routes/orders.js
 import { Router } from "express";
+import products from "../data/inventory.js";
 import { AppError } from "../middleware/errorHandler.js";
 
 const router = Router();
 
 const COOKIE_NAME = "shopkart_cart";
-const COOKIE_OPTIONS = {
-  httpOnly: true,
-  maxAge: 7 * 24 * 60 * 60 * 1000,
-  sameSite: "lax",
-};
 
-// In-memory order store — resets on server restart (no DB)
-// In production you'd write this to a database
 const orders = [];
 
-// POST /api/orders — place an order from current cart
+// POST /api/orders
 router.post("/", (req, res, next) => {
   const { name, email, address } = req.body;
 
@@ -34,6 +28,33 @@ router.post("/", (req, res, next) => {
     return next(new AppError("Cart is empty", 400));
   }
 
+  // Validate stock before committing anything
+  // Check all items first so we never partially deduct
+  for (const item of cart) {
+    const product = products.find((p) => p.id === item.productId);
+
+    if (!product) {
+      return next(
+        new AppError(`Product ${item.productId} no longer exists`, 400),
+      );
+    }
+
+    if (product.stock < item.quantity) {
+      return next(
+        new AppError(
+          `Only ${product.stock} unit(s) of "${product.name}" left in stock`,
+          400,
+        ),
+      );
+    }
+  }
+
+  // All stock checks passed — now deduct
+  for (const item of cart) {
+    const product = products.find((p) => p.id === item.productId);
+    product.stock -= item.quantity;
+  }
+
   const order = {
     id: `ORD-${Date.now()}`,
     customer: { name, email, address },
@@ -43,8 +64,6 @@ router.post("/", (req, res, next) => {
   };
 
   orders.push(order);
-
-  // Clear the cart cookie after successful order
   res.clearCookie(COOKIE_NAME);
 
   res.status(201).json({
@@ -54,7 +73,7 @@ router.post("/", (req, res, next) => {
   });
 });
 
-// GET /api/orders — list all orders (for demo purposes)
+// GET /api/orders
 router.get("/", (req, res) => {
   res.json({ success: true, count: orders.length, data: orders });
 });

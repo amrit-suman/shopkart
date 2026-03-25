@@ -1,5 +1,5 @@
 // frontend/src/components/layout/Toast.jsx
-import { useCart } from "../../context/CartContext.jsx";
+import { useCart } from "../../hooks/useCart.js";
 import styles from "./Toast.module.css";
 
 export default function Toast() {

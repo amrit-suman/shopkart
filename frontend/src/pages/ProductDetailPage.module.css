@@ -138,3 +138,11 @@
   opacity: 0.5;
   cursor: not-allowed;
 }
+.stockOut {
+  color: var(--color-danger) !important;
+}
+
+.qtyHint {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}

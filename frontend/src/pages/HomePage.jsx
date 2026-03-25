@@ -1,43 +1,34 @@
 // frontend/src/pages/HomePage.jsx
-import { useState, useEffect } from "react";
-import axios from "axios";
+import { useState } from "react";
 import ProductCard from "../components/product/ProductCard.jsx";
+import { useFetch } from "../hooks/useFetch.js";
 import styles from "./HomePage.module.css";
 
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001";
 
 export default function HomePage() {
-  const [products, setProducts] = useState([]);
-  const [categories, setCategories] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
   const [activeCategory, setActiveCategory] = useState("");
   const [sort, setSort] = useState("");
   const [search, setSearch] = useState("");
 
-  useEffect(() => {
-    axios
-      .get(`${API_URL}/api/products/categories/list`)
-      .then((r) => setCategories(r.data.data))
-      .catch(console.error);
-  }, []);
+  const params = new URLSearchParams();
+  if (activeCategory) params.set("category", activeCategory);
+  if (sort) params.set("sort", sort);
+  if (search) params.set("search", search);
 
-  useEffect(() => {
-    setLoading(true);
-    const params = new URLSearchParams();
-    if (activeCategory) params.set("category", activeCategory);
-    if (sort) params.set("sort", sort);
-    if (search) params.set("search", search);
+  const {
+    data: productsData,
+    loading,
+    error,
+    refetch: refreshProducts,
+  } = useFetch(`${API_URL}/api/products?${params}`);
 
-    axios
-      .get(`${API_URL}/api/products?${params}`)
-      .then((r) => {
-        setProducts(r.data.data);
-        setError(null);
-      })
-      .catch(() => setError("Failed to load products"))
-      .finally(() => setLoading(false));
-  }, [activeCategory, sort, search]);
+  const { data: categoriesData } = useFetch(
+    `${API_URL}/api/products/categories/list`,
+  );
+
+  const products = productsData?.data ?? [];
+  const categories = categoriesData?.data ?? [];
 
   return (
     <main className="container">
@@ -83,13 +74,13 @@ export default function HomePage() {
         </select>
       </div>
 
-      {error && <p className={styles.error}>{error}</p>}
+      {error && <p className={styles.error}>Failed to load products</p>}
       {loading && <p className={styles.loading}>Loading products...</p>}
 
       {!loading && !error && (
         <div className={styles.grid}>
           {products.map((p) => (
-            <ProductCard key={p.id} product={p} />
+            <ProductCard key={p.id} product={p} onAddToCart={refreshProducts} />
           ))}
         </div>
       )}
