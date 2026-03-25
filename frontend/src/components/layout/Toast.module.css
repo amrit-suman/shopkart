@@ -1,0 +1,33 @@
+/* frontend/src/components/layout/Toast.module.css */
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 500;
+  z-index: 999;
+  animation: slideIn 0.2s ease;
+  box-shadow: var(--shadow-md);
+}
+
+.success {
+  background: var(--color-success);
+  color: white;
+}
+.error {
+  background: var(--color-danger);
+  color: white;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
