@@ -11,6 +11,7 @@ export function useFetch(url) {
   useEffect(() => {
     const controller = new AbortController();
 
+    setData(null); // clear stale data so old results don't linger
     setLoading(true);
     axios
       .get(url, { signal: controller.signal })

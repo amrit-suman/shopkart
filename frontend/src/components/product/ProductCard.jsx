@@ -4,9 +4,14 @@ import { useCart } from "../../hooks/useCart.js";
 import { formatPrice } from "../../utils/formatPrice.js";
 import styles from "./ProductCard.module.css";
 
-export default function ProductCard({ product }) {
+export default function ProductCard({ product, onAddToCart }) {
   const { addToCart, loading } = useCart();
   const navigate = useNavigate();
+
+  const handleAddToCart = async () => {
+    await addToCart(product.id);
+    onAddToCart?.();
+  };
 
   return (
     <div className={styles.card}>
@@ -33,7 +38,7 @@ export default function ProductCard({ product }) {
 
         <button
           className={styles.addBtn}
-          onClick={() => addToCart(product.id)}
+          onClick={handleAddToCart}
           disabled={loading || product.stock === 0}
         >
           {product.stock === 0 ? "Out of stock" : "Add to cart"}

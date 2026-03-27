@@ -1,5 +1,5 @@
 // frontend/src/pages/HomePage.jsx
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import ProductCard from "../components/product/ProductCard.jsx";
 import { useFetch } from "../hooks/useFetch.js";
 import styles from "./HomePage.module.css";
@@ -10,11 +10,18 @@ export default function HomePage() {
   const [activeCategory, setActiveCategory] = useState("");
   const [sort, setSort] = useState("");
   const [search, setSearch] = useState("");
+  const [debouncedSearch, setDebouncedSearch] = useState("");
+
+  // Debounce search input — wait 400 ms after user stops typing
+  useEffect(() => {
+    const timer = setTimeout(() => setDebouncedSearch(search), 400);
+    return () => clearTimeout(timer);
+  }, [search]);
 
   const params = new URLSearchParams();
   if (activeCategory) params.set("category", activeCategory);
   if (sort) params.set("sort", sort);
-  if (search) params.set("search", search);
+  if (debouncedSearch) params.set("search", debouncedSearch);
 
   const {
     data: productsData,

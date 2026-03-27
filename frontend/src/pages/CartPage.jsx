@@ -5,7 +5,7 @@ import { formatPrice } from "../utils/formatPrice.js";
 import styles from "./CartPage.module.css";
 
 export default function CartPage() {
-  const { cartItems, cartTotal, updateQuantity, removeFromCart } = useCart();
+  const { cartItems, cartTotal, loading, updateQuantity, removeFromCart } = useCart();
   const navigate = useNavigate();
 
   if (cartItems.length === 0) {
@@ -39,12 +39,14 @@ export default function CartPage() {
               <div className={styles.qtyControl}>
                 <button
                   onClick={() => updateQuantity(product.id, quantity - 1)}
+                  disabled={loading}
                 >
                   −
                 </button>
                 <span>{quantity}</span>
                 <button
                   onClick={() => updateQuantity(product.id, quantity + 1)}
+                  disabled={loading}
                 >
                   +
                 </button>
@@ -57,6 +59,7 @@ export default function CartPage() {
               <button
                 className={styles.remove}
                 onClick={() => removeFromCart(product.id)}
+                disabled={loading}
               >
                 ✕
               </button>
