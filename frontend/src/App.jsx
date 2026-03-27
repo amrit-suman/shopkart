@@ -2,6 +2,7 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { CartProvider } from "./context/CartContext.jsx";
 import { AuthProvider } from "./context/AuthContext.jsx";
+import { ThemeProvider } from "./context/ThemeContext.jsx";
 import { useAuth } from "./hooks/useAuth.js";
 import Navbar from "./components/layout/Navbar.jsx";
 import Toast from "./components/layout/Toast.jsx";
@@ -25,6 +26,7 @@ function ProtectedRoute({ children }) {
 export default function App() {
   return (
     <BrowserRouter>
+      <ThemeProvider>
       <AuthProvider>
         <CartProvider>
           <Navbar />
@@ -71,6 +73,7 @@ export default function App() {
           </Routes>
         </CartProvider>
       </AuthProvider>
+      </ThemeProvider>
     </BrowserRouter>
   );
 }

@@ -36,7 +36,7 @@
 
 .error {
   padding: 0.65rem 0.9rem;
-  background: #fee2e2;
+  background: var(--color-danger-bg, #fee2e2);
   color: var(--color-danger);
   border-radius: var(--radius);
   font-size: 0.9rem;
@@ -63,6 +63,8 @@
   outline: none;
   transition: border-color 0.15s;
   resize: vertical;
+  background: var(--color-white);
+  color: var(--color-text);
 }
 
 .field input:focus,
@@ -146,7 +148,8 @@
 
 .paymentSelected {
   border-color: var(--color-primary);
-  background: #eff6ff;
+  background: var(--color-bg);
+  color: var(--color-text);
 }
 
 .paymentRadio {

@@ -12,8 +12,8 @@
 .icon {
   width: 64px;
   height: 64px;
-  background: #dcfce7;
-  color: #16a34a;
+  background: var(--color-success-bg, #dcfce7);
+  color: var(--color-success);
   border-radius: 50%;
   font-size: 2rem;
   display: flex;
@@ -59,13 +59,13 @@ h1 {
 }
 
 .badgeSuccess {
-  background: #dcfce7;
-  color: #15803d;
+  background: var(--color-success-bg, #dcfce7);
+  color: var(--color-success);
 }
 
 .badgePending {
-  background: #fef9c3;
-  color: #854d0e;
+  background: var(--color-warning-bg, #fef9c3);
+  color: var(--color-warning, #854d0e);
 }
 
 .sub {

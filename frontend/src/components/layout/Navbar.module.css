@@ -27,6 +27,20 @@
   gap: 0.5rem;
 }
 
+.themeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem;
+  border-radius: var(--radius);
+  color: var(--color-text-muted);
+  transition: color 0.15s, background 0.15s;
+}
+.themeBtn:hover {
+  color: var(--color-primary);
+  background: var(--color-border);
+}
+
 .cartBtn {
   position: relative;
   display: flex;
@@ -71,7 +85,7 @@
 .profileBtn:hover,
 .profileBtnActive {
   border-color: var(--color-primary);
-  background: #f0f4ff;
+  background: var(--color-bg);
 }
 
 .navAvatar {

@@ -121,6 +121,8 @@
   outline: none;
   resize: vertical;
   transition: border-color 0.15s;
+  background: var(--color-white);
+  color: var(--color-text);
 }
 .field input:focus,
 .field textarea:focus {
@@ -128,7 +130,7 @@
 }
 
 .readOnly {
-  background: var(--color-bg, #f9fafb);
+  background: var(--color-bg);
   color: var(--color-text-muted);
   cursor: default;
 }
@@ -154,7 +156,7 @@
 /* ── Messages ── */
 .error {
   padding: 0.6rem 0.85rem;
-  background: #fee2e2;
+  background: var(--color-danger-bg, #fee2e2);
   color: var(--color-danger);
   border-radius: var(--radius);
   font-size: 0.875rem;
@@ -162,8 +164,8 @@
 
 .success {
   padding: 0.6rem 0.85rem;
-  background: #dcfce7;
-  color: #15803d;
+  background: var(--color-success-bg, #dcfce7);
+  color: var(--color-success);
   border-radius: var(--radius);
   font-size: 0.875rem;
   font-weight: 600;

@@ -1,5 +1,6 @@
 // backend/src/routes/orders.js
 import { Router } from "express";
+import crypto from "crypto";
 import pool from "../config/db.js";
 import { protect } from "../middleware/auth.js";
 import { AppError } from "../middleware/errorHandler.js";
@@ -19,7 +20,15 @@ const getCart = (req) => {
 
 // POST /api/orders  — place an order (requires login)
 router.post("/", protect, async (req, res, next) => {
-  const { name, email, address, paymentMethod } = req.body;
+  const {
+    name,
+    email,
+    address,
+    paymentMethod,
+    razorpayPaymentId,
+    razorpayOrderId,
+    razorpaySignature,
+  } = req.body;
 
   if (!name || !email || !address)
     return next(new AppError("name, email, and address are required", 400));
@@ -27,6 +36,26 @@ router.post("/", protect, async (req, res, next) => {
   const validMethods = ["card", "upi", "cod"];
   if (!paymentMethod || !validMethods.includes(paymentMethod))
     return next(new AppError("paymentMethod must be card, upi, or cod", 400));
+
+  // Verify Razorpay signature for card/upi payments
+  if (paymentMethod !== "cod") {
+    if (!razorpayPaymentId || !razorpayOrderId || !razorpaySignature)
+      return next(
+        new AppError(
+          "razorpayPaymentId, razorpayOrderId, and razorpaySignature are required for online payments",
+          400,
+        ),
+      );
+
+    const body = `${razorpayOrderId}|${razorpayPaymentId}`;
+    const expectedSignature = crypto
+      .createHmac("sha256", process.env.RAZORPAY_KEY_SECRET)
+      .update(body)
+      .digest("hex");
+
+    if (expectedSignature !== razorpaySignature)
+      return next(new AppError("Payment verification failed", 400));
+  }
 
   const cart = getCart(req);
   if (cart.length === 0) return next(new AppError("Cart is empty", 400));
@@ -87,10 +116,9 @@ router.post("/", protect, async (req, res, next) => {
       );
     }
 
-    // Create payment record — COD stays pending, card/UPI simulated as completed
+    // Payment record: COD is pending; Razorpay card/upi is completed with real transaction ref
     const paymentStatus = paymentMethod === "cod" ? "pending" : "completed";
-    const transactionRef =
-      paymentMethod !== "cod" ? `TXN-${Date.now()}` : null;
+    const transactionRef = razorpayPaymentId ?? null;
 
     const { rows: paymentRows } = await client.query(
       `INSERT INTO payments (order_id, amount, method, status, transaction_ref)
@@ -134,19 +162,24 @@ router.get("/", protect, async (req, res, next) => {
              'product_id', oi.product_id,
              'name',       oi.name,
              'price',      oi.price,
-             'quantity',   oi.quantity
+             'quantity',   oi.quantity,
+             'image',      pr.image
            ) ORDER BY oi.id
          ) AS items,
          json_build_object(
+           'id',              p.id,
            'method',          p.method,
            'status',          p.status,
-           'transaction_ref', p.transaction_ref
+           'amount',          p.amount,
+           'transaction_ref', p.transaction_ref,
+           'paid_at',         p.created_at
          ) AS payment
        FROM orders o
        JOIN order_items oi ON oi.order_id = o.id
+       LEFT JOIN products pr ON pr.id = oi.product_id
        LEFT JOIN payments p ON p.order_id = o.id
        WHERE o.user_id = $1
-       GROUP BY o.id, p.method, p.status, p.transaction_ref
+       GROUP BY o.id, p.id, p.method, p.status, p.amount, p.transaction_ref, p.created_at
        ORDER BY o.created_at DESC`,
       [req.user.id],
     );
@@ -169,19 +202,24 @@ router.get("/:ref", protect, async (req, res, next) => {
              'product_id', oi.product_id,
              'name',       oi.name,
              'price',      oi.price,
-             'quantity',   oi.quantity
+             'quantity',   oi.quantity,
+             'image',      pr.image
            ) ORDER BY oi.id
          ) AS items,
          json_build_object(
+           'id',              p.id,
            'method',          p.method,
            'status',          p.status,
-           'transaction_ref', p.transaction_ref
+           'amount',          p.amount,
+           'transaction_ref', p.transaction_ref,
+           'paid_at',         p.created_at
          ) AS payment
        FROM orders o
        JOIN order_items oi ON oi.order_id = o.id
+       LEFT JOIN products pr ON pr.id = oi.product_id
        LEFT JOIN payments p ON p.order_id = o.id
        WHERE o.order_ref = $1 AND o.user_id = $2
-       GROUP BY o.id, p.method, p.status, p.transaction_ref`,
+       GROUP BY o.id, p.id, p.method, p.status, p.amount, p.transaction_ref, p.created_at`,
       [req.params.ref, req.user.id],
     );
     if (rows.length === 0) return next(new AppError("Order not found", 404));
