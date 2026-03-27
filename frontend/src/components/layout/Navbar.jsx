@@ -1,11 +1,18 @@
 // frontend/src/components/layout/Navbar.jsx
 import { Link, useNavigate } from "react-router-dom";
 import { useCart } from "../../hooks/useCart.js";
+import { useAuth } from "../../hooks/useAuth.js";
 import styles from "./Navbar.module.css";
 
 export default function Navbar() {
   const { cartCount } = useCart();
+  const { user, logout } = useAuth();
   const navigate = useNavigate();
+
+  const handleLogout = () => {
+    logout();
+    navigate("/login");
+  };
 
   return (
     <nav className={styles.nav}>
@@ -23,6 +30,18 @@ export default function Navbar() {
             <CartIcon />
             {cartCount > 0 && <span className={styles.badge}>{cartCount}</span>}
           </button>
+          {user && (
+            <>
+              <span className={styles.username}>{user.username}</span>
+              <button
+                className={styles.logoutBtn}
+                onClick={handleLogout}
+                aria-label="Logout"
+              >
+                Logout
+              </button>
+            </>
+          )}
         </div>
       </div>
     </nav>

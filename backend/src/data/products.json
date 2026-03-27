@@ -6,77 +6,3997 @@
     "category": "electronics",
     "rating": 4.5,
     "stock": 15,
-    "description": "Premium over-ear headphones with 30-hour battery life and active noise cancellation.",
+    "description": "Premium over-ear headphones with 30h battery and active noise cancellation.",
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
   },
   {
     "id": "2",
-    "name": "Mechanical Keyboard",
+    "name": "Mechanical Keyboard TKL",
     "price": 4599,
     "category": "electronics",
     "rating": 4.8,
     "stock": 8,
-    "description": "TKL layout with Cherry MX Brown switches. USB-C, RGB backlit.",
+    "description": "TKL layout with Cherry MX Brown switches, USB-C, RGB backlit.",
     "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
   },
   {
     "id": "3",
-    "name": "Minimalist Leather Wallet",
-    "price": 799,
-    "category": "accessories",
-    "rating": 4.3,
-    "stock": 42,
-    "description": "Slim bifold wallet. Genuine full-grain leather, holds 6 cards.",
-    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+    "name": "True Wireless Earbuds",
+    "price": 1499,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "True wireless earbuds with 24h battery and IPX5 water resistance.",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400"
   },
   {
     "id": "4",
-    "name": "Running Shoes",
+    "name": "Portable Bluetooth Speaker",
+    "price": 2299,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "360-degree sound, 20h battery, waterproof portable speaker.",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400"
+  },
+  {
+    "id": "5",
+    "name": "USB-C 7-in-1 Hub",
+    "price": 1999,
+    "category": "electronics",
+    "rating": 4.3,
+    "stock": 18,
+    "description": "7-in-1 hub with 4K HDMI, 100W PD, USB 3.0 and SD card reader.",
+    "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=400"
+  },
+  {
+    "id": "6",
+    "name": "Wireless Ergonomic Mouse",
+    "price": 1299,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "Silent ergonomic mouse with 3 device pairing and 18-month battery.",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400"
+  },
+  {
+    "id": "7",
+    "name": "1080p Webcam",
+    "price": 3499,
+    "category": "electronics",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Full HD webcam with built-in mic and auto light correction.",
+    "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400"
+  },
+  {
+    "id": "8",
+    "name": "Aluminium Laptop Stand",
+    "price": 1599,
+    "category": "electronics",
+    "rating": 4.7,
+    "stock": 25,
+    "description": "Adjustable aluminium laptop stand, foldable, fits 10\u201317 inch laptops.",
+    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=400"
+  },
+  {
+    "id": "9",
+    "name": "Monitor Light Bar",
+    "price": 899,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 40,
+    "description": "Asymmetric LED monitor light with no screen glare and touch dimmer.",
+    "image": "https://images.unsplash.com/photo-1593640408182-31c228b29976?w=400"
+  },
+  {
+    "id": "10",
+    "name": "Smart Plug Wi-Fi",
+    "price": 699,
+    "category": "electronics",
+    "rating": 4.2,
+    "stock": 55,
+    "description": "Wi-Fi smart plug with energy monitoring, voice assistant compatible.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400"
+  },
+  {
+    "id": "11",
+    "name": "Portable SSD 1TB",
+    "price": 5499,
+    "category": "electronics",
+    "rating": 4.8,
+    "stock": 10,
+    "description": "1TB portable SSD, USB 3.2, 1050MB/s read speed, shock resistant.",
+    "image": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?w=400"
+  },
+  {
+    "id": "12",
+    "name": "Drawing Tablet 10x6",
+    "price": 6999,
+    "category": "electronics",
+    "rating": 4.6,
+    "stock": 7,
+    "description": "10x6 inch graphic tablet with 8192 pressure levels and battery-free stylus.",
+    "image": "https://images.unsplash.com/photo-1563203369-26f2e4a5ccf7?w=400"
+  },
+  {
+    "id": "13",
+    "name": "Wireless Charging Pad 15W",
+    "price": 899,
+    "category": "electronics",
+    "rating": 4.3,
+    "stock": 45,
+    "description": "15W Qi wireless charging pad compatible with all Qi devices.",
+    "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400"
+  },
+  {
+    "id": "14",
+    "name": "USB Condenser Microphone",
+    "price": 3999,
+    "category": "electronics",
+    "rating": 4.7,
+    "stock": 9,
+    "description": "Cardioid condenser USB mic for podcasting and streaming.",
+    "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=400"
+  },
+  {
+    "id": "15",
+    "name": "4K Webcam Pro",
+    "price": 6499,
+    "category": "electronics",
+    "rating": 4.7,
+    "stock": 6,
+    "description": "4K 30fps webcam with HDR and dual noise-cancelling microphone.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+  },
+  {
+    "id": "16",
+    "name": "LED Desk Lamp USB",
+    "price": 1199,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 28,
+    "description": "LED desk lamp with 5 colour temperatures, touch dimmer and USB charging.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400"
+  },
+  {
+    "id": "17",
+    "name": "Raspberry Pi 4 Kit",
+    "price": 3999,
+    "category": "electronics",
+    "rating": 4.8,
+    "stock": 5,
+    "description": "Raspberry Pi 4 starter kit with case, power supply and 32GB SD card.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+  },
+  {
+    "id": "18",
+    "name": "Mechanical Numpad RGB",
+    "price": 1299,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 15,
+    "description": "Compact wireless numpad with RGB backlit and hot-swappable switches.",
+    "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400"
+  },
+  {
+    "id": "19",
+    "name": "HDMI 2.1 Cable 2m",
+    "price": 499,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 60,
+    "description": "8K HDMI 2.1 cable, 2 metres, braided nylon, gold-plated connectors.",
+    "image": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400"
+  },
+  {
+    "id": "20",
+    "name": "Phone Mount Magnetic Car",
+    "price": 699,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 50,
+    "description": "Magnetic car phone mount for dashboard or air vent, universal fit.",
+    "image": "https://images.unsplash.com/photo-1544148103-0773bf10d330?w=400"
+  },
+  {
+    "id": "21",
+    "name": "Portable Power Bank 20000mAh",
+    "price": 1899,
+    "category": "electronics",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "20000mAh power bank with 65W USB-C PD and dual USB-A output.",
+    "image": "https://images.unsplash.com/photo-1609592806596-4e8d9d2dc0da?w=400"
+  },
+  {
+    "id": "22",
+    "name": "Smart LED Bulb E27",
+    "price": 799,
+    "category": "electronics",
+    "rating": 4.3,
+    "stock": 40,
+    "description": "16 million colour smart LED bulb, app and voice controlled, E27.",
+    "image": "https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?w=400"
+  },
+  {
+    "id": "23",
+    "name": "Fingerprint Padlock",
+    "price": 1299,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Biometric fingerprint padlock, stores 20 fingerprints, IP67 rated.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400"
+  },
+  {
+    "id": "24",
+    "name": "USB-C to Lightning Cable",
+    "price": 699,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 65,
+    "description": "MFi certified 1.8m USB-C to Lightning braided cable.",
+    "image": "https://images.unsplash.com/photo-1601134467661-3d775b999c8b?w=400"
+  },
+  {
+    "id": "25",
+    "name": "Digital Photo Frame 10-inch",
+    "price": 2499,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 12,
+    "description": "10-inch IPS digital photo frame with Wi-Fi and cloud photo sharing.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+  },
+  {
+    "id": "26",
+    "name": "Noise Cancelling Earbuds Pro",
+    "price": 3999,
+    "category": "electronics",
+    "rating": 4.7,
+    "stock": 14,
+    "description": "Hybrid ANC earbuds with 8h battery, IPX4 and wireless charging case.",
+    "image": "https://images.unsplash.com/photo-1598331668826-20cecc596b86?w=400"
+  },
+  {
+    "id": "27",
+    "name": "Smart Home Hub",
+    "price": 2999,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 9,
+    "description": "Smart home hub compatible with Zigbee, Z-Wave, Wi-Fi and Bluetooth.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400"
+  },
+  {
+    "id": "28",
+    "name": "Portable Projector Mini",
+    "price": 8999,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 4,
+    "description": "Mini projector, 200 ANSI lumens, 1080p support, built-in speaker.",
+    "image": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400"
+  },
+  {
+    "id": "29",
+    "name": "Retractable USB Hub 4-port",
+    "price": 599,
+    "category": "electronics",
+    "rating": 4.3,
+    "stock": 50,
+    "description": "Slim 4-port USB 3.0 hub with retractable cable, plug and play.",
+    "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=400"
+  },
+  {
+    "id": "30",
+    "name": "Desktop RGB Fan 3-pack",
+    "price": 1499,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 16,
+    "description": "120mm ARGB case fans with controller, 3-pack.",
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400"
+  },
+  {
+    "id": "31",
+    "name": "Wireless Keyboard Slim",
+    "price": 1799,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "Ultra-slim wireless keyboard, multi-device, 12 months battery life.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
+  },
+  {
+    "id": "32",
+    "name": "Screen Privacy Filter 15-inch",
+    "price": 999,
+    "category": "electronics",
+    "rating": 4.3,
+    "stock": 18,
+    "description": "Anti-spy privacy filter for 15-inch laptop screens, matte finish.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+  },
+  {
+    "id": "33",
+    "name": "Clip-on Ring Light",
+    "price": 799,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 35,
+    "description": "10-inch clip-on ring light with 3 colour modes and 10 brightness levels.",
+    "image": "https://images.unsplash.com/photo-1519638399535-1b036603ac77?w=400"
+  },
+  {
+    "id": "34",
+    "name": "GaN Charger 65W",
+    "price": 1299,
+    "category": "electronics",
+    "rating": 4.7,
+    "stock": 30,
+    "description": "65W GaN 3-port charger, USB-C PD + 2x USB-A, foldable plug.",
+    "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400"
+  },
+  {
+    "id": "35",
+    "name": "Cable Management Box",
+    "price": 799,
+    "category": "electronics",
+    "rating": 4.3,
+    "stock": 28,
+    "description": "Desktop cable organiser box with power strip slot, bamboo lid.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400"
+  },
+  {
+    "id": "36",
+    "name": "Laptop Privacy Screen Filter",
+    "price": 1099,
+    "category": "electronics",
+    "rating": 4.2,
+    "stock": 15,
+    "description": "Magnetic privacy filter for 13-inch laptops, easy attach/detach.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+  },
+  {
+    "id": "37",
+    "name": "Smart Doorbell Camera",
+    "price": 5999,
+    "category": "electronics",
+    "rating": 4.6,
+    "stock": 8,
+    "description": "1080p video doorbell with motion detection and two-way audio.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400"
+  },
+  {
+    "id": "38",
+    "name": "NFC Business Card",
+    "price": 299,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 80,
+    "description": "Programmable NFC business card, tap to share contact details.",
+    "image": "https://images.unsplash.com/photo-1554774853-719586f82d77?w=400"
+  },
+  {
+    "id": "39",
+    "name": "Trackball Mouse Wireless",
+    "price": 2499,
+    "category": "electronics",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Ergonomic wireless trackball mouse, reduces wrist strain, 3 device pairing.",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400"
+  },
+  {
+    "id": "40",
+    "name": "USB-C Docking Station",
+    "price": 4999,
+    "category": "electronics",
+    "rating": 4.7,
+    "stock": 9,
+    "description": "12-in-1 USB-C docking station with dual 4K HDMI and Gigabit Ethernet.",
+    "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=400"
+  },
+  {
+    "id": "41",
+    "name": "Screen Cleaning Kit",
+    "price": 399,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 70,
+    "description": "LCD screen cleaning kit with microfibre cloth and spray solution.",
+    "image": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400"
+  },
+  {
+    "id": "42",
+    "name": "Wrist Rest Keyboard",
+    "price": 549,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 45,
+    "description": "Memory foam wrist rest for full-size keyboards, non-slip base.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
+  },
+  {
+    "id": "43",
+    "name": "Surge Protector 6-outlet",
+    "price": 1199,
+    "category": "electronics",
+    "rating": 4.6,
+    "stock": 25,
+    "description": "6-outlet surge protector with 3 USB ports, 1080 joules protection.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400"
+  },
+  {
+    "id": "44",
+    "name": "Foldable Wireless Keyboard",
+    "price": 1599,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 14,
+    "description": "Foldable Bluetooth keyboard for tablets and phones, pocket-sized.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
+  },
+  {
+    "id": "45",
+    "name": "USB Desk Fan with LED",
+    "price": 999,
+    "category": "electronics",
+    "rating": 4.2,
+    "stock": 32,
+    "description": "USB powered desk fan with ambient LED ring, 3 speed settings.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400"
+  },
+  {
+    "id": "46",
+    "name": "Action Camera 4K",
+    "price": 9999,
+    "category": "electronics",
+    "rating": 4.7,
+    "stock": 6,
+    "description": "4K 60fps action camera, waterproof to 10m, with stabilisation.",
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400"
+  },
+  {
+    "id": "47",
+    "name": "Smart Scale Body Composition",
+    "price": 1999,
+    "category": "electronics",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Smart scale with 13 body metrics, app sync via Bluetooth.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "48",
+    "name": "Laptop Cooling Pad",
+    "price": 1199,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 22,
+    "description": "Laptop cooling pad with 2 fans and adjustable height stand.",
+    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=400"
+  },
+  {
+    "id": "49",
+    "name": "Cable Bite Protector Set",
+    "price": 299,
+    "category": "electronics",
+    "rating": 4.3,
+    "stock": 75,
+    "description": "Set of 6 silicone cable protectors for USB and lightning cables.",
+    "image": "https://images.unsplash.com/photo-1601134467661-3d775b999c8b?w=400"
+  },
+  {
+    "id": "50",
+    "name": "Portable LED Projector Screen",
+    "price": 3499,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 7,
+    "description": "60-inch portable projector screen, wrinkle-free matte white fabric.",
+    "image": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400"
+  },
+  {
+    "id": "51",
+    "name": "Running Shoes Lightweight",
     "price": 3499,
     "category": "footwear",
     "rating": 4.6,
     "stock": 20,
-    "description": "Lightweight with responsive foam sole. Available in sizes 6–13.",
+    "description": "Lightweight runners with responsive foam sole, sizes 6\u201313.",
     "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
   },
   {
-    "id": "5",
-    "name": "Stainless Steel Water Bottle",
+    "id": "52",
+    "name": "Minimalist Canvas Sneakers",
+    "price": 2999,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "Clean canvas sneakers with vulcanised sole, unisex sizing.",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400"
+  },
+  {
+    "id": "53",
+    "name": "Leather Chelsea Boots",
+    "price": 5499,
+    "category": "footwear",
+    "rating": 4.7,
+    "stock": 12,
+    "description": "Genuine leather Chelsea boots with elastic side panels and rubber sole.",
+    "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400"
+  },
+  {
+    "id": "54",
+    "name": "Trail Running Shoes",
+    "price": 4499,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 15,
+    "description": "Aggressive grip outsole, rock plate, lightweight trail running shoes.",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400"
+  },
+  {
+    "id": "55",
+    "name": "Suede Slip-on Loafers",
+    "price": 2499,
+    "category": "footwear",
+    "rating": 4.4,
+    "stock": 18,
+    "description": "Premium suede slip-on loafers with memory foam insole.",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400"
+  },
+  {
+    "id": "56",
+    "name": "High Top Canvas Sneakers",
+    "price": 3299,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "Canvas high-top sneakers with ankle support and rubber toe cap.",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400"
+  },
+  {
+    "id": "57",
+    "name": "Adjustable Sport Sandals",
+    "price": 1999,
+    "category": "footwear",
+    "rating": 4.3,
+    "stock": 25,
+    "description": "Sport sandals with arch support and quick-dry webbing straps.",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400"
+  },
+  {
+    "id": "58",
+    "name": "GORE-TEX Hiking Boots",
+    "price": 5999,
+    "category": "footwear",
+    "rating": 4.7,
+    "stock": 10,
+    "description": "Waterproof hiking boots with ankle support and Vibram sole.",
+    "image": "https://images.unsplash.com/photo-1520219306100-ec4afef75f42?w=400"
+  },
+  {
+    "id": "59",
+    "name": "Merino Wool Slippers",
+    "price": 1299,
+    "category": "footwear",
+    "rating": 4.8,
+    "stock": 28,
+    "description": "100% merino wool slippers with non-slip suede sole.",
+    "image": "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=400"
+  },
+  {
+    "id": "60",
+    "name": "Leather Oxford Dress Shoes",
+    "price": 4999,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 8,
+    "description": "Genuine leather Oxfords with leather sole, Goodyear welt construction.",
+    "image": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=400"
+  },
+  {
+    "id": "61",
+    "name": "Platform Chunky Sneakers",
+    "price": 2799,
+    "category": "footwear",
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Chunky platform sneakers with 4cm sole, multiple colourways.",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400"
+  },
+  {
+    "id": "62",
+    "name": "Cushioned Running Socks 3-pack",
+    "price": 499,
+    "category": "footwear",
+    "rating": 4.7,
+    "stock": 60,
+    "description": "Arch support running socks, moisture-wicking, 3-pack.",
+    "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=400"
+  },
+  {
+    "id": "63",
+    "name": "Memory Foam Insoles",
+    "price": 399,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 55,
+    "description": "Memory foam insoles with arch support, trim to fit any shoe.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": "64",
+    "name": "Boat Deck Shoes",
+    "price": 3299,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "Classic boat shoes in full-grain leather with non-slip sole.",
+    "image": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=400"
+  },
+  {
+    "id": "65",
+    "name": "Knit Running Sneakers",
+    "price": 3799,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 16,
+    "description": "Breathable knit upper sneakers with foam midsole, sock-like fit.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": "66",
+    "name": "Leather Derby Shoes",
+    "price": 4599,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 9,
+    "description": "Full-grain leather derby shoes with open lacing and rubber sole.",
+    "image": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=400"
+  },
+  {
+    "id": "67",
+    "name": "Slip-on Espadrilles",
+    "price": 1499,
+    "category": "footwear",
+    "rating": 4.3,
+    "stock": 22,
+    "description": "Jute espadrilles with canvas upper, lightweight and breathable.",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400"
+  },
+  {
+    "id": "68",
+    "name": "Waterproof Snow Boots",
+    "price": 4999,
+    "category": "footwear",
+    "rating": 4.7,
+    "stock": 10,
+    "description": "Insulated waterproof snow boots, rated to -30\u00b0C.",
+    "image": "https://images.unsplash.com/photo-1520219306100-ec4afef75f42?w=400"
+  },
+  {
+    "id": "69",
+    "name": "Suede Ankle Boots",
+    "price": 3999,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "Suede ankle boots with stacked heel and side zip closure.",
+    "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400"
+  },
+  {
+    "id": "70",
+    "name": "Zero Drop Barefoot Shoes",
+    "price": 3299,
+    "category": "footwear",
+    "rating": 4.4,
+    "stock": 12,
+    "description": "Wide toe box barefoot shoes with 4mm sole, natural foot movement.",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400"
+  },
+  {
+    "id": "71",
+    "name": "Leather Moccasins",
+    "price": 2299,
+    "category": "footwear",
+    "rating": 4.4,
+    "stock": 16,
+    "description": "Handcrafted leather moccasins with cushioned insole.",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400"
+  },
+  {
+    "id": "72",
+    "name": "Steel Toe Safety Boots",
+    "price": 3999,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 10,
+    "description": "S3-rated steel toe safety boots with slip-resistant sole.",
+    "image": "https://images.unsplash.com/photo-1520219306100-ec4afef75f42?w=400"
+  },
+  {
+    "id": "73",
+    "name": "Flip Flops Beach",
+    "price": 699,
+    "category": "footwear",
+    "rating": 4.2,
+    "stock": 45,
+    "description": "Lightweight EVA flip flops with contoured footbed, multiple colours.",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400"
+  },
+  {
+    "id": "74",
+    "name": "Wool Ankle Socks 5-pack",
+    "price": 599,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 50,
+    "description": "Merino wool ankle socks, anti-blister, 5-pack assorted colours.",
+    "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=400"
+  },
+  {
+    "id": "75",
+    "name": "Vegan Leather Trainers",
+    "price": 3199,
+    "category": "footwear",
+    "rating": 4.4,
+    "stock": 15,
+    "description": "Plant-based leather trainers with recycled rubber sole.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": "76",
+    "name": "Shoe Care Kit Complete",
+    "price": 699,
+    "category": "footwear",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "Complete shoe care kit with polish, brush, cloth and conditioner.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": "77",
+    "name": "Calf-length Rain Boots",
+    "price": 2799,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "100% waterproof rubber rain boots, calf height, easy pull-on.",
+    "image": "https://images.unsplash.com/photo-1520219306100-ec4afef75f42?w=400"
+  },
+  {
+    "id": "78",
+    "name": "Compression Running Socks",
+    "price": 699,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 40,
+    "description": "Graduated compression running socks, 20-30mmHg, knee high.",
+    "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=400"
+  },
+  {
+    "id": "79",
+    "name": "Retro Low-top Trainers",
+    "price": 2599,
+    "category": "footwear",
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Vintage-inspired low-top trainers with gum rubber sole.",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400"
+  },
+  {
+    "id": "80",
+    "name": "Suede Desert Boots",
+    "price": 3499,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Classic suede desert boots with crepe sole, chukka height.",
+    "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400"
+  },
+  {
+    "id": "81",
+    "name": "Hiking Sandals Sport",
+    "price": 2299,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Technical hiking sandals with toe protection and drainage ports.",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400"
+  },
+  {
+    "id": "82",
+    "name": "Laceless Casual Sneakers",
+    "price": 2799,
+    "category": "footwear",
+    "rating": 4.3,
+    "stock": 18,
+    "description": "Laceless slip-on sneakers with elastic closure and padded collar.",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400"
+  },
+  {
+    "id": "83",
+    "name": "Leather Sandals Handmade",
+    "price": 1999,
+    "category": "footwear",
+    "rating": 4.7,
+    "stock": 12,
+    "description": "Handmade full-grain leather sandals with adjustable buckle straps.",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400"
+  },
+  {
+    "id": "84",
+    "name": "Indoor Football Boots",
+    "price": 2999,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 10,
+    "description": "Flat-sole indoor football boots with synthetic leather upper.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": "85",
+    "name": "Shoe Stretcher Wooden",
+    "price": 549,
+    "category": "footwear",
+    "rating": 4.4,
+    "stock": 25,
+    "description": "2-way wooden shoe stretcher with metal bunion plugs, pair.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": "86",
+    "name": "Double-wall Water Bottle 1L",
     "price": 649,
     "category": "lifestyle",
     "rating": 4.7,
     "stock": 60,
-    "description": "1L double-walled insulated bottle. Keeps cold 24h, hot 12h.",
+    "description": "1L insulated bottle, keeps cold 24h and hot 12h, leak-proof.",
     "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"
   },
   {
-    "id": "6",
-    "name": "Desk Lamp with USB Charging",
+    "id": "87",
+    "name": "French Press Coffee Maker 1L",
+    "price": 1499,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 25,
+    "description": "Borosilicate glass French press with stainless steel filter, 1L.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+  },
+  {
+    "id": "88",
+    "name": "Pour Over Coffee Set",
+    "price": 1999,
+    "category": "lifestyle",
+    "rating": 4.7,
+    "stock": 15,
+    "description": "Complete pour over set with dripper, server, 100 filters and scoop.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+  },
+  {
+    "id": "89",
+    "name": "Aeropress Coffee Maker",
+    "price": 2499,
+    "category": "lifestyle",
+    "rating": 4.8,
+    "stock": 18,
+    "description": "Compact Aeropress with 350 micro-filters, brews in 60 seconds.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+  },
+  {
+    "id": "90",
+    "name": "Temperature Control Kettle",
+    "price": 1899,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "1.7L kettle with 6 temperature presets and 30-min keep-warm.",
+    "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400"
+  },
+  {
+    "id": "91",
+    "name": "Extra-large Bamboo Cutting Board",
+    "price": 799,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "Bamboo cutting board with deep juice groove and hanging handle.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "92",
+    "name": "Pre-seasoned Cast Iron Skillet",
+    "price": 2299,
+    "category": "lifestyle",
+    "rating": 4.8,
+    "stock": 20,
+    "description": "10-inch pre-seasoned cast iron skillet, oven safe to 260\u00b0C.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "93",
+    "name": "Tri-ply Cookware Set 5pc",
+    "price": 7999,
+    "category": "lifestyle",
+    "rating": 4.7,
+    "stock": 8,
+    "description": "5-piece tri-ply stainless steel cookware set, induction ready.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "94",
+    "name": "Teak Cooking Spoon Set",
+    "price": 399,
+    "category": "lifestyle",
+    "rating": 4.4,
+    "stock": 50,
+    "description": "Set of 5 natural teak cooking spoons and spatulas.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "95",
+    "name": "Silicone Baking Mat 2-pack",
+    "price": 499,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 45,
+    "description": "Non-stick silicone baking mat, oven safe to 230\u00b0C, 2-pack.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "96",
+    "name": "Borosilicate Food Containers 4-set",
+    "price": 1299,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 22,
+    "description": "4-piece borosilicate glass containers with airtight snap lids.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "97",
+    "name": "Indoor Herb Garden Kit",
+    "price": 899,
+    "category": "lifestyle",
+    "rating": 4.3,
+    "stock": 20,
+    "description": "Starter kit with 6 seed varieties, biodegradable pots and soil.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "98",
+    "name": "Soy Wax Scented Candle",
+    "price": 699,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 40,
+    "description": "Hand-poured soy candle, 50h burn, cedarwood and vanilla scent.",
+    "image": "https://images.unsplash.com/photo-1602513104634-2c55f8d6d34e?w=400"
+  },
+  {
+    "id": "99",
+    "name": "Stonewashed Linen Napkins 6-set",
+    "price": 799,
+    "category": "lifestyle",
+    "rating": 4.4,
+    "stock": 28,
+    "description": "Set of 6 stonewashed linen dinner napkins, machine washable.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "100",
+    "name": "Digital Kitchen Scale 5kg",
+    "price": 699,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 35,
+    "description": "0.1g precision kitchen scale with tare function, 5kg max.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "101",
+    "name": "Magnetic Spice Rack 12-piece",
+    "price": 999,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "12-piece magnetic spice rack with labelled tins, wall mountable.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "102",
+    "name": "Cold Brew Coffee Maker 1L",
+    "price": 1699,
+    "category": "lifestyle",
+    "rating": 4.7,
+    "stock": 16,
+    "description": "1L cold brew coffee maker with removable filter and glass carafe.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+  },
+  {
+    "id": "103",
+    "name": "Cocktail Shaker Set 7pc",
+    "price": 1499,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "7-piece stainless steel cocktail kit with shaker, strainer and jigger.",
+    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400"
+  },
+  {
+    "id": "104",
+    "name": "Handmade Ceramic Mug Set 2pc",
+    "price": 549,
+    "category": "lifestyle",
+    "rating": 4.2,
+    "stock": 30,
+    "description": "Set of 2 handcrafted 350ml ceramic mugs, microwave safe.",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"
+  },
+  {
+    "id": "105",
+    "name": "Espresso Tamper 58mm",
+    "price": 799,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 18,
+    "description": "Stainless steel espresso tamper, 58mm base, calibrated to 15kg.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+  },
+  {
+    "id": "106",
+    "name": "Copper Moscow Mule Mugs 2-set",
+    "price": 1299,
+    "category": "lifestyle",
+    "rating": 4.7,
+    "stock": 14,
+    "description": "Set of 2 pure copper Moscow Mule mugs with hammered finish.",
+    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400"
+  },
+  {
+    "id": "107",
+    "name": "Wine Aerator Pourer",
+    "price": 699,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "In-bottle wine aerator and pourer, no-drip spout.",
+    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400"
+  },
+  {
+    "id": "108",
+    "name": "Cheese Board with Tools",
+    "price": 1499,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Acacia wood cheese board with slate sections and 4 tools.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "109",
+    "name": "Salad Spinner Large",
+    "price": 899,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Large salad spinner with non-slip base and one-touch brake.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "110",
+    "name": "Mortar and Pestle Granite",
+    "price": 799,
+    "category": "lifestyle",
+    "rating": 4.7,
+    "stock": 18,
+    "description": "2-cup granite mortar and pestle, unpolished interior for grip.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "111",
+    "name": "Nut Milk Bag 2-pack",
+    "price": 349,
+    "category": "lifestyle",
+    "rating": 4.4,
+    "stock": 35,
+    "description": "Fine mesh nut milk bags for almond milk and cold brew, 2-pack.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"
+  },
+  {
+    "id": "112",
+    "name": "Beeswax Food Wraps 3-pack",
+    "price": 499,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 40,
+    "description": "Reusable beeswax food wraps in S, M, L, plastic-free kitchen.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "113",
+    "name": "Insulated Lunch Box",
+    "price": 899,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Stainless steel insulated lunch box, 1.2L, leak-proof, 4h warm.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"
+  },
+  {
+    "id": "114",
+    "name": "Compostable Bamboo Plates 12pc",
+    "price": 449,
+    "category": "lifestyle",
+    "rating": 4.3,
+    "stock": 30,
+    "description": "100% compostable bamboo plates, set of 12, for events.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "115",
+    "name": "Cast Iron Dutch Oven 5L",
+    "price": 3999,
+    "category": "lifestyle",
+    "rating": 4.8,
+    "stock": 8,
+    "description": "5L enamelled cast iron Dutch oven, oven safe to 260\u00b0C.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "116",
+    "name": "Wooden Bread Box",
     "price": 1299,
     "category": "lifestyle",
     "rating": 4.4,
-    "stock": 30,
-    "description": "LED with 5 colour temperatures, touch dimmer, and USB-A port.",
-    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400"
+    "stock": 14,
+    "description": "Bamboo bread box with roll-top lid, keeps bread fresh 3x longer.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
   },
   {
-    "id": "7",
-    "name": "Yoga Mat",
+    "id": "117",
+    "name": "Reusable Coffee Filter",
+    "price": 299,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 55,
+    "description": "Stainless steel reusable coffee filter, fits most drip machines.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+  },
+  {
+    "id": "118",
+    "name": "Silicone Stretch Lids 7-set",
+    "price": 549,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 45,
+    "description": "Set of 7 silicone stretch lids in assorted sizes, BPA-free.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "119",
+    "name": "Wooden Cooking Utensil Set 6pc",
+    "price": 699,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "Set of 6 bamboo cooking utensils with holder, heat resistant.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "120",
+    "name": "Bamboo Steamer 2-tier",
+    "price": 799,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 18,
+    "description": "Two-tier bamboo steamer, 25cm diameter, with lid.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "121",
+    "name": "Copper Measuring Cups Set",
+    "price": 899,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Set of 5 copper-finish stainless steel measuring cups with ring.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "122",
+    "name": "Glass Meal Prep Containers 7pc",
+    "price": 1599,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 16,
+    "description": "7-piece glass meal prep set, divided containers with lids.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "123",
+    "name": "Ceramic Nonstick Frying Pan 28cm",
+    "price": 1799,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Ceramic-coated non-stick frying pan, PFOA-free, induction ready.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "124",
+    "name": "Coffee Grinder Manual",
+    "price": 1199,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 14,
+    "description": "Adjustable burr hand coffee grinder, ceramic burrs, 30g capacity.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+  },
+  {
+    "id": "125",
+    "name": "Kitchen Timer Magnetic",
+    "price": 399,
+    "category": "lifestyle",
+    "rating": 4.4,
+    "stock": 40,
+    "description": "Magnetic kitchen timer, countdown and clock mode, loud alarm.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "126",
+    "name": "Instant Read Thermometer",
+    "price": 899,
+    "category": "lifestyle",
+    "rating": 4.7,
+    "stock": 22,
+    "description": "Waterproof instant-read meat thermometer, reads in 2 seconds.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "127",
+    "name": "Lemon Squeezer Stainless",
+    "price": 449,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "Heavy-duty stainless steel citrus squeezer, ergonomic handles.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "128",
+    "name": "Herb Scissors 5-blade",
+    "price": 499,
+    "category": "lifestyle",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "5-blade herb scissors with cleaning comb, dishwasher safe.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "129",
+    "name": "Mandoline Slicer Adjustable",
+    "price": 1199,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "Adjustable mandoline slicer with 5 blades and safety glove.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "130",
+    "name": "Avocado Slicer 3-in-1",
+    "price": 299,
+    "category": "lifestyle",
+    "rating": 4.3,
+    "stock": 50,
+    "description": "3-in-1 avocado tool for splitting, pitting and slicing.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "131",
+    "name": "Insulated Travel Coffee Mug",
+    "price": 799,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 28,
+    "description": "360ml vacuum-insulated travel mug, spill-proof, 6h hot.",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"
+  },
+  {
+    "id": "132",
+    "name": "Bamboo Dish Rack",
+    "price": 1099,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 16,
+    "description": "2-tier bamboo dish drying rack with removable tray.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "133",
+    "name": "Reusable Produce Bags 9-set",
+    "price": 349,
+    "category": "lifestyle",
+    "rating": 4.5,
+    "stock": 45,
+    "description": "Mesh and muslin reusable produce bags, set of 9 in 3 sizes.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "134",
+    "name": "Moka Pot Stovetop Espresso",
+    "price": 1399,
+    "category": "lifestyle",
+    "rating": 4.7,
+    "stock": 18,
+    "description": "6-cup aluminium Moka pot, makes authentic Italian espresso.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+  },
+  {
+    "id": "135",
+    "name": "Collapsible Colander Silicone",
+    "price": 599,
+    "category": "lifestyle",
+    "rating": 4.4,
+    "stock": 25,
+    "description": "Collapsible silicone colander with handles, space-saving design.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "136",
+    "name": "Yoga Mat 6mm TPE",
     "price": 999,
     "category": "fitness",
     "rating": 4.5,
     "stock": 25,
-    "description": "6mm thick non-slip TPE mat with carrying strap. 183 x 61cm.",
+    "description": "6mm non-slip TPE yoga mat with alignment lines and carry strap.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "137",
+    "name": "Resistance Bands Set 5pc",
+    "price": 799,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 40,
+    "description": "5 latex resistance bands, 10\u201350 lbs, with carry bag.",
+    "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400"
+  },
+  {
+    "id": "138",
+    "name": "High-density Foam Roller",
+    "price": 899,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "High-density EVA foam roller for muscle recovery, 90cm.",
+    "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400"
+  },
+  {
+    "id": "139",
+    "name": "Speed Jump Rope Aluminium",
+    "price": 599,
+    "category": "fitness",
+    "rating": 4.7,
+    "stock": 50,
+    "description": "Aluminium speed rope with sealed ball bearings, adjustable cable.",
+    "image": "https://images.unsplash.com/photo-1434596922112-19c563067271?w=400"
+  },
+  {
+    "id": "140",
+    "name": "Adjustable Dumbbell 2\u201324kg",
+    "price": 8999,
+    "category": "fitness",
+    "rating": 4.8,
+    "stock": 6,
+    "description": "Single adjustable dumbbell replacing 8 pairs, 2\u201324kg range.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "141",
+    "name": "Doorway Pull-up Bar",
+    "price": 1299,
+    "category": "fitness",
+    "rating": 4.4,
+    "stock": 18,
+    "description": "No-drill doorway pull-up bar, adjustable, fits frames 60\u2013100cm.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "142",
+    "name": "Double Wheel Ab Roller",
+    "price": 699,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "Double wheel ab roller with extra-wide base and knee pad.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "143",
+    "name": "Weightlifting Gloves",
+    "price": 699,
+    "category": "fitness",
+    "rating": 4.3,
+    "stock": 30,
+    "description": "Half-finger weightlifting gloves with wrist wrap, anti-slip palm.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "144",
+    "name": "Yoga Blocks Set 2pc",
+    "price": 699,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 40,
+    "description": "Set of 2 high-density foam yoga blocks for alignment support.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "145",
+    "name": "Battle Rope 10m",
+    "price": 3999,
+    "category": "fitness",
+    "rating": 4.7,
+    "stock": 8,
+    "description": "10m undulation battle rope with protective sleeve and anchor strap.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "146",
+    "name": "Cast Iron Kettlebell 16kg",
+    "price": 2499,
+    "category": "fitness",
+    "rating": 4.8,
+    "stock": 12,
+    "description": "16kg cast iron kettlebell with flat base and powder coat finish.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "147",
+    "name": "Percussion Massage Gun",
+    "price": 4999,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Percussion massage gun with 6 heads, 5 speeds and 4h battery.",
+    "image": "https://images.unsplash.com/photo-1616279969856-759f316a5ac1?w=400"
+  },
+  {
+    "id": "148",
+    "name": "Gym Duffel Bag 40L",
+    "price": 1799,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "40L gym bag with wet/dry compartment and ventilated shoe pocket.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "149",
+    "name": "Agility Ladder 12-rung",
+    "price": 799,
+    "category": "fitness",
+    "rating": 4.4,
+    "stock": 25,
+    "description": "12-rung speed agility ladder with carry bag and ground stakes.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "150",
+    "name": "Wooden Balance Board",
+    "price": 1499,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Solid wood balance board for core training and physical therapy.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "151",
+    "name": "4-inch Weightlifting Belt",
+    "price": 1999,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "4-inch genuine leather weightlifting belt with double-prong buckle.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "152",
+    "name": "Protein Shaker Bottle 700ml",
+    "price": 449,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 60,
+    "description": "700ml shaker with mixing ball and screw-on supplement storage.",
     "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400"
   },
   {
-    "id": "8",
-    "name": "Ceramic Coffee Mug Set",
-    "price": 549,
-    "category": "lifestyle",
-    "rating": 4.2,
+    "id": "153",
+    "name": "Cooling Towel Instant",
+    "price": 399,
+    "category": "fitness",
+    "rating": 4.4,
     "stock": 50,
-    "description": "Set of 2 handcrafted 350ml mugs. Microwave and dishwasher safe.",
-    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"
+    "description": "Instant cooling towel, stays cool for hours, machine washable.",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400"
+  },
+  {
+    "id": "154",
+    "name": "Yoga Strap 8ft",
+    "price": 299,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 55,
+    "description": "Cotton yoga strap with D-ring buckle, 8ft length, multiple colours.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "155",
+    "name": "Gym Chalk Block 8pc",
+    "price": 399,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 40,
+    "description": "Magnesium carbonate gym chalk, 8 blocks, improves grip for lifting.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "156",
+    "name": "Suspension Trainer Straps",
+    "price": 2499,
+    "category": "fitness",
+    "rating": 4.7,
+    "stock": 10,
+    "description": "Full body suspension trainer with door anchor and carry bag.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "157",
+    "name": "Pilates Ring Magic Circle",
+    "price": 699,
+    "category": "fitness",
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Flexible pilates ring for inner thigh and core resistance work.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "158",
+    "name": "Push-up Handles Rotating",
+    "price": 599,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "Rotating push-up handles that reduce wrist strain, non-slip base.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "159",
+    "name": "Ankle Weights Adjustable 2kg",
+    "price": 799,
+    "category": "fitness",
+    "rating": 4.4,
+    "stock": 25,
+    "description": "Adjustable ankle weights 0.5\u20132kg per leg, velcro strap.",
+    "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400"
+  },
+  {
+    "id": "160",
+    "name": "Trigger Point Ball Set 3pc",
+    "price": 499,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "Set of 3 massage balls in different firmness levels for trigger points.",
+    "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400"
+  },
+  {
+    "id": "161",
+    "name": "Pull-up Assist Band Heavy",
+    "price": 699,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 30,
+    "description": "Heavy resistance band for pull-up assistance and mobility work.",
+    "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400"
+  },
+  {
+    "id": "162",
+    "name": "Running Hydration Vest 5L",
+    "price": 2299,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Lightweight 5L running vest with 2L hydration reservoir.",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400"
+  },
+  {
+    "id": "163",
+    "name": "Barbell Pad Squat",
+    "price": 499,
+    "category": "fitness",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "High-density foam barbell pad for squats and hip thrusts.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "164",
+    "name": "Exercise Ball 65cm",
+    "price": 899,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Anti-burst 65cm stability ball for core training and stretching.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "165",
+    "name": "Skipping Rope Weighted",
+    "price": 799,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Weighted 500g skipping rope for cardio and strength training.",
+    "image": "https://images.unsplash.com/photo-1434596922112-19c563067271?w=400"
+  },
+  {
+    "id": "166",
+    "name": "Compression Knee Sleeves Pair",
+    "price": 899,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 22,
+    "description": "7mm neoprene compression knee sleeves for squatting, pair.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "167",
+    "name": "Lacrosse Massage Ball",
+    "price": 299,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 55,
+    "description": "Hard rubber lacrosse ball for deep tissue massage and mobility.",
+    "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400"
+  },
+  {
+    "id": "168",
+    "name": "Dip Station Freestanding",
+    "price": 3999,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 6,
+    "description": "Freestanding dip station with knurled grip bars, 150kg rated.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "169",
+    "name": "Gym Timer Interval Clock",
+    "price": 1499,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 10,
+    "description": "Large LED gym timer with countdown, HIIT and Tabata modes.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "170",
+    "name": "Muscle Roller Stick",
+    "price": 599,
+    "category": "fitness",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "Hand-held muscle roller stick for pre and post workout recovery.",
+    "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400"
+  },
+  {
+    "id": "171",
+    "name": "Figure 8 Lifting Straps",
+    "price": 399,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 40,
+    "description": "Figure 8 lifting straps for deadlifts and rows, cotton.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "172",
+    "name": "Plyometric Box 3-in-1",
+    "price": 4999,
+    "category": "fitness",
+    "rating": 4.7,
+    "stock": 5,
+    "description": "Wooden 3-in-1 plyometric box, 50/60/75cm heights, no-slip surface.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400"
+  },
+  {
+    "id": "173",
+    "name": "Yoga Towel Non-slip",
+    "price": 649,
+    "category": "fitness",
+    "rating": 4.6,
+    "stock": 22,
+    "description": "Microfibre non-slip yoga towel with corner pockets, mat-sized.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "174",
+    "name": "Mini Resistance Loops 5pc",
+    "price": 499,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 45,
+    "description": "Set of 5 mini loop resistance bands for glute and leg activation.",
+    "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400"
+  },
+  {
+    "id": "175",
+    "name": "Hex Dumbbell 10kg Single",
+    "price": 1299,
+    "category": "fitness",
+    "rating": 4.7,
+    "stock": 15,
+    "description": "Rubber-coated hex dumbbell, 10kg, knurled chrome handle.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "176",
+    "name": "Macrame Wall Hanging Large",
+    "price": 1299,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 12,
+    "description": "Handmade boho macrame wall art, 60x90cm, natural undyed cotton.",
+    "image": "https://images.unsplash.com/photo-1617103996702-96ff29b1c467?w=400"
+  },
+  {
+    "id": "177",
+    "name": "Geometric Metal Planters 3-set",
+    "price": 699,
+    "category": "Home Decor",
+    "rating": 4.4,
+    "stock": 18,
+    "description": "Gold geometric metal planters for succulents, set of 3 sizes.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "178",
+    "name": "Natural Linen Throw Pillow",
+    "price": 899,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "Natural linen cushion cover with invisible zip, 45x45cm.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+  },
+  {
+    "id": "179",
+    "name": "Handwoven Rattan Fruit Basket",
+    "price": 799,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Hand-woven rattan fruit bowl with handles, 30cm diameter.",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400"
+  },
+  {
+    "id": "180",
+    "name": "Glass Geometric Terrarium",
+    "price": 1499,
+    "category": "Home Decor",
+    "rating": 4.7,
+    "stock": 10,
+    "description": "Geometric glass terrarium with moss, stones and figurines included.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "181",
+    "name": "Fine Art Print Poster A2",
+    "price": 499,
+    "category": "Home Decor",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "Archival quality gicl\u00e9e print on 200gsm matte paper, A2 size.",
+    "image": "https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=400"
+  },
+  {
+    "id": "182",
+    "name": "Solid Walnut Photo Frame A4",
+    "price": 649,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "Solid walnut photo frame with glass front and easel back, A4.",
+    "image": "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=400"
+  },
+  {
+    "id": "183",
+    "name": "Seagrass Storage Basket Set 3pc",
+    "price": 899,
+    "category": "Home Decor",
+    "rating": 4.3,
+    "stock": 16,
+    "description": "Set of 3 seagrass woven storage baskets with leather handles.",
+    "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400"
+  },
+  {
+    "id": "184",
+    "name": "Walnut Floating Shelf Set 3pc",
+    "price": 1299,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Set of 3 solid walnut floating shelves with invisible fixings.",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400"
+  },
+  {
+    "id": "185",
+    "name": "Stonewashed Linen Table Runner",
+    "price": 549,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Stonewashed linen table runner, 40x150cm, multiple earth tones.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "186",
+    "name": "Matte Ceramic Bud Vase Set 3pc",
+    "price": 1199,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 14,
+    "description": "Set of 3 matte ceramic bud vases in neutral earth tones.",
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400"
+  },
+  {
+    "id": "187",
+    "name": "Warm White LED Fairy Lights 10m",
+    "price": 499,
+    "category": "Home Decor",
+    "rating": 4.7,
+    "stock": 35,
+    "description": "Warm white LED fairy lights, 10m, with timer and dimmer.",
+    "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400"
+  },
+  {
+    "id": "188",
+    "name": "Brass Incense Holder Set",
+    "price": 449,
+    "category": "Home Decor",
+    "rating": 4.4,
+    "stock": 25,
+    "description": "Brass incense holder set with 40 assorted incense sticks.",
+    "image": "https://images.unsplash.com/photo-1602513104634-2c55f8d6d34e?w=400"
+  },
+  {
+    "id": "189",
+    "name": "Acacia Wood Serving Tray",
+    "price": 699,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Natural acacia wood serving tray with cutout handles.",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400"
+  },
+  {
+    "id": "190",
+    "name": "Bamboo Room Divider 4-panel",
+    "price": 3999,
+    "category": "Home Decor",
+    "rating": 4.4,
+    "stock": 5,
+    "description": "4-panel bamboo room divider with fabric panels, foldable.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+  },
+  {
+    "id": "191",
+    "name": "Chunky Knit Throw Blanket",
+    "price": 2299,
+    "category": "Home Decor",
+    "rating": 4.8,
+    "stock": 10,
+    "description": "Hand-knitted chunky wool throw blanket, 120x150cm, natural.",
+    "image": "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=400"
+  },
+  {
+    "id": "192",
+    "name": "Minimalist Wall Clock 30cm",
+    "price": 1299,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 14,
+    "description": "Silent sweep wall clock, 30cm diameter, matte white or black.",
+    "image": "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=400"
+  },
+  {
+    "id": "193",
+    "name": "Glass Display Cloche Dome",
+    "price": 899,
+    "category": "Home Decor",
+    "rating": 4.7,
+    "stock": 10,
+    "description": "Glass cloche dome with solid wood base, 15cm x 20cm.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "194",
+    "name": "Metal Mesh Decorative Lantern",
+    "price": 1099,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 12,
+    "description": "Metal mesh lantern with glass panels for candles or LED lights.",
+    "image": "https://images.unsplash.com/photo-1602513104634-2c55f8d6d34e?w=400"
+  },
+  {
+    "id": "195",
+    "name": "Velvet Throw Pillow Set 2pc",
+    "price": 999,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 16,
+    "description": "Set of 2 velvet cushion covers, 50x50cm, zipper closure.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+  },
+  {
+    "id": "196",
+    "name": "Woven Cotton Throw 130x170cm",
+    "price": 1499,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 12,
+    "description": "Handwoven cotton throw with fringed edges, 130x170cm.",
+    "image": "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=400"
+  },
+  {
+    "id": "197",
+    "name": "Dried Flower Arrangement",
+    "price": 899,
+    "category": "Home Decor",
+    "rating": 4.4,
+    "stock": 15,
+    "description": "Preserved dried pampas grass and wildflower arrangement.",
+    "image": "https://images.unsplash.com/photo-1617103996702-96ff29b1c467?w=400"
+  },
+  {
+    "id": "198",
+    "name": "Linen Curtain Panel Set 2pc",
+    "price": 2499,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 8,
+    "description": "Stonewashed linen curtain panels, 140x260cm, rod pocket top.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+  },
+  {
+    "id": "199",
+    "name": "Scandi-style Wooden Mobile",
+    "price": 699,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Minimalist wooden hanging mobile, natural birch, 6 arms.",
+    "image": "https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=400"
+  },
+  {
+    "id": "200",
+    "name": "Jute Round Floor Rug 120cm",
+    "price": 1999,
+    "category": "Home Decor",
+    "rating": 4.4,
+    "stock": 8,
+    "description": "Handwoven jute round rug, 120cm diameter, natural undyed.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+  },
+  {
+    "id": "201",
+    "name": "Ceramic Oil Diffuser",
+    "price": 1199,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 14,
+    "description": "Ultrasonic ceramic oil diffuser, 300ml, 7 LED colours.",
+    "image": "https://images.unsplash.com/photo-1602513104634-2c55f8d6d34e?w=400"
+  },
+  {
+    "id": "202",
+    "name": "Wicker Pendant Lamp Shade",
+    "price": 1599,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 8,
+    "description": "Hand-woven wicker pendant lamp shade, 35cm, E27 fitting.",
+    "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400"
+  },
+  {
+    "id": "203",
+    "name": "Mirror Round Arched 50cm",
+    "price": 1799,
+    "category": "Home Decor",
+    "rating": 4.7,
+    "stock": 10,
+    "description": "Round arched mirror with natural rattan frame, 50cm diameter.",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400"
+  },
+  {
+    "id": "204",
+    "name": "Linen Storage Ottoman",
+    "price": 2999,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 6,
+    "description": "Linen upholstered storage ottoman with wooden legs, 80x40cm.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+  },
+  {
+    "id": "205",
+    "name": "Candle Holder Trio Brass",
+    "price": 899,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 14,
+    "description": "Set of 3 tapered candle holders in brushed brass, varying heights.",
+    "image": "https://images.unsplash.com/photo-1602513104634-2c55f8d6d34e?w=400"
+  },
+  {
+    "id": "206",
+    "name": "Stoneware Dinner Set 12pc",
+    "price": 5999,
+    "category": "Home Decor",
+    "rating": 4.7,
+    "stock": 5,
+    "description": "12-piece reactive glaze stoneware dinner set for 4, speckled finish.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "207",
+    "name": "Cotton Knit Storage Baskets 2pc",
+    "price": 899,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "Set of 2 cotton rope storage baskets with handles.",
+    "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400"
+  },
+  {
+    "id": "208",
+    "name": "Hammered Copper Vase",
+    "price": 1299,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 8,
+    "description": "Hand-hammered copper bud vase, 25cm height, aged finish.",
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400"
+  },
+  {
+    "id": "209",
+    "name": "Linen Table Cloth 150x250cm",
+    "price": 1099,
+    "category": "Home Decor",
+    "rating": 4.5,
+    "stock": 10,
+    "description": "Stonewashed linen tablecloth for 6-seater table, machine washable.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400"
+  },
+  {
+    "id": "210",
+    "name": "Shadow Box Display Frame",
+    "price": 799,
+    "category": "Home Decor",
+    "rating": 4.4,
+    "stock": 12,
+    "description": "Deep shadow box frame for 3D objects, 30x30cm, white.",
+    "image": "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=400"
+  },
+  {
+    "id": "211",
+    "name": "Vitamin C Brightening Serum",
+    "price": 1299,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "15% vitamin C serum with hyaluronic acid, brightens and protects.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400"
+  },
+  {
+    "id": "212",
+    "name": "SPF50 Lightweight Sunscreen",
+    "price": 899,
+    "category": "skincare",
+    "rating": 4.7,
+    "stock": 30,
+    "description": "Lightweight SPF50 PA+++ sunscreen, no white cast, 50ml.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400"
+  },
+  {
+    "id": "213",
+    "name": "Retinol Anti-ageing Night Cream",
+    "price": 1599,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "0.3% retinol night cream with peptides and ceramides.",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400"
+  },
+  {
+    "id": "214",
+    "name": "2% Hyaluronic Acid Serum",
+    "price": 999,
+    "category": "skincare",
+    "rating": 4.7,
+    "stock": 25,
+    "description": "Multi-weight hyaluronic acid serum with ceramides, 30ml.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400"
+  },
+  {
+    "id": "215",
+    "name": "Niacinamide 10% + Zinc Serum",
+    "price": 799,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 30,
+    "description": "10% niacinamide serum minimises pores and controls sebum.",
+    "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400"
+  },
+  {
+    "id": "216",
+    "name": "Sulfate-free Gentle Cleanser",
+    "price": 699,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Hydrating face wash for all skin types, pH balanced, 150ml.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400"
+  },
+  {
+    "id": "217",
+    "name": "Kaolin Clay Detox Mask",
+    "price": 899,
+    "category": "skincare",
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Kaolin and charcoal clay mask, unclogs pores, 75ml.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400"
+  },
+  {
+    "id": "218",
+    "name": "Alcohol-free Rose Water Toner",
+    "price": 549,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "Rose water toner with aloe vera, balances and hydrates, 200ml.",
+    "image": "https://images.unsplash.com/photo-1601049541271-f9db6e23b4a4?w=400"
+  },
+  {
+    "id": "219",
+    "name": "5% Caffeine Eye Cream",
+    "price": 999,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 18,
+    "description": "Caffeine eye cream to reduce dark circles and morning puffiness.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400"
+  },
+  {
+    "id": "220",
+    "name": "Plant Squalane Face Oil",
+    "price": 1199,
+    "category": "skincare",
+    "rating": 4.7,
+    "stock": 15,
+    "description": "100% plant-derived squalane oil, lightweight and non-comedogenic.",
+    "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400"
+  },
+  {
+    "id": "221",
+    "name": "AHA BHA Liquid Exfoliant",
+    "price": 1399,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "10% AHA + 2% BHA weekly exfoliant, resurfaces skin texture.",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400"
+  },
+  {
+    "id": "222",
+    "name": "Korean Sheet Mask Set 10pc",
+    "price": 799,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 25,
+    "description": "Variety pack of 10 Korean sheet masks, 5 different formulas.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400"
+  },
+  {
+    "id": "223",
+    "name": "Micellar Cleansing Water 400ml",
+    "price": 599,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "Gentle micellar water, removes makeup without rinsing, 400ml.",
+    "image": "https://images.unsplash.com/photo-1601049541271-f9db6e23b4a4?w=400"
+  },
+  {
+    "id": "224",
+    "name": "Jade Facial Roller",
+    "price": 699,
+    "category": "skincare",
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Dual-ended jade roller for lymphatic drainage and depuffing.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400"
+  },
+  {
+    "id": "225",
+    "name": "Daily Moisturiser SPF30",
+    "price": 1099,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 22,
+    "description": "Lightweight daily moisturiser with SPF30, hyaluronic and niacinamide.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400"
+  },
+  {
+    "id": "226",
+    "name": "Bakuchiol Natural Retinol Serum",
+    "price": 1499,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Plant-based bakuchiol serum, retinol alternative, safe for all skin.",
+    "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400"
+  },
+  {
+    "id": "227",
+    "name": "Centella Cica Healing Cream",
+    "price": 899,
+    "category": "skincare",
+    "rating": 4.7,
+    "stock": 20,
+    "description": "Centella asiatica calming cream, repairs skin barrier, 50ml.",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400"
+  },
+  {
+    "id": "228",
+    "name": "Salicylic Acid Face Wash",
+    "price": 699,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "2% salicylic acid face wash for acne-prone skin, 150ml.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400"
+  },
+  {
+    "id": "229",
+    "name": "Gua Sha Sculpting Tool",
+    "price": 599,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Rose quartz gua sha facial sculpting stone with carry pouch.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400"
+  },
+  {
+    "id": "230",
+    "name": "Overnight Lip Mask",
+    "price": 449,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "Hydrating overnight lip mask with shea butter and vitamin E.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400"
+  },
+  {
+    "id": "231",
+    "name": "Peptide Firming Neck Cream",
+    "price": 1299,
+    "category": "skincare",
+    "rating": 4.4,
+    "stock": 12,
+    "description": "Firming neck and d\u00e9colletage cream with tripeptides, 50ml.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400"
+  },
+  {
+    "id": "232",
+    "name": "Waterless Exfoliating Toner Pads",
+    "price": 899,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 16,
+    "description": "Pre-soaked exfoliating toner pads with PHA and willow bark, 60-pack.",
+    "image": "https://images.unsplash.com/photo-1601049541271-f9db6e23b4a4?w=400"
+  },
+  {
+    "id": "233",
+    "name": "Tranexamic Acid Pigmentation Serum",
+    "price": 1199,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "5% tranexamic acid serum for hyperpigmentation and dark spots.",
+    "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400"
+  },
+  {
+    "id": "234",
+    "name": "Oat Milk Barrier Moisturiser",
+    "price": 999,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 18,
+    "description": "Oat milk moisturiser for dry and sensitive skin, fragrance-free.",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400"
+  },
+  {
+    "id": "235",
+    "name": "Hydrogel Under Eye Patches 60pc",
+    "price": 699,
+    "category": "skincare",
+    "rating": 4.4,
+    "stock": 22,
+    "description": "Collagen hydrogel under eye patches, 30 pairs, depuffs and firms.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400"
+  },
+  {
+    "id": "236",
+    "name": "Fermented Rice Water Essence",
+    "price": 1099,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 15,
+    "description": "Traditional rice water essence, brightens and hydrates, 150ml.",
+    "image": "https://images.unsplash.com/photo-1601049541271-f9db6e23b4a4?w=400"
+  },
+  {
+    "id": "237",
+    "name": "Zinc SPF30 Mineral Sunscreen",
+    "price": 799,
+    "category": "skincare",
+    "rating": 4.4,
+    "stock": 18,
+    "description": "Tinted zinc oxide mineral sunscreen, reef-safe, SPF30, 50ml.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400"
+  },
+  {
+    "id": "238",
+    "name": "Polyglutamic Acid Serum",
+    "price": 1199,
+    "category": "skincare",
+    "rating": 4.7,
+    "stock": 12,
+    "description": "PGA serum holds 4x more moisture than hyaluronic acid, 30ml.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400"
+  },
+  {
+    "id": "239",
+    "name": "Green Tea Antioxidant Serum",
+    "price": 999,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 16,
+    "description": "EGCG green tea serum for antioxidant protection, 30ml.",
+    "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400"
+  },
+  {
+    "id": "240",
+    "name": "Snail Mucin Repair Essence",
+    "price": 899,
+    "category": "skincare",
+    "rating": 4.7,
+    "stock": 18,
+    "description": "96% snail secretion filtrate essence for repair and hydration.",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400"
+  },
+  {
+    "id": "241",
+    "name": "Full-grain Leather Wallet",
+    "price": 799,
+    "category": "accessories",
+    "rating": 4.3,
+    "stock": 30,
+    "description": "Slim bifold wallet in full-grain leather, holds 6 cards.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "242",
+    "name": "Heavy-duty Canvas Tote Bag",
+    "price": 599,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 40,
+    "description": "12oz canvas tote with inner zip pocket and reinforced handles.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "243",
+    "name": "RFID Leather Card Holder",
+    "price": 649,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "RFID-blocking card holder in genuine leather, holds 8 cards.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "244",
+    "name": "Polarised UV400 Sunglasses",
+    "price": 1299,
+    "category": "accessories",
+    "rating": 4.6,
+    "stock": 22,
+    "description": "UV400 polarised sunglasses with TR90 frame, unisex design.",
+    "image": "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?w=400"
+  },
+  {
+    "id": "245",
+    "name": "NATO Watch Strap 20mm",
+    "price": 349,
+    "category": "accessories",
+    "rating": 4.3,
+    "stock": 50,
+    "description": "20mm nylon NATO strap with quick-release spring bars, 12 colours.",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400"
+  },
+  {
+    "id": "246",
+    "name": "Leather Passport Holder",
+    "price": 549,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 28,
+    "description": "Genuine leather passport cover with card slots and pen loop.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "247",
+    "name": "Water-resistant Backpack 25L",
+    "price": 2499,
+    "category": "accessories",
+    "rating": 4.7,
+    "stock": 15,
+    "description": "25L backpack with laptop sleeve, USB port and hidden pocket.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "248",
+    "name": "Titanium Keychain Multi-tool",
+    "price": 449,
+    "category": "accessories",
+    "rating": 4.2,
+    "stock": 30,
+    "description": "8-in-1 titanium multi-tool, TSA approved, fits on keyring.",
+    "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=400"
+  },
+  {
+    "id": "249",
+    "name": "Leather Phone Wallet Case",
+    "price": 799,
+    "category": "accessories",
+    "rating": 4.3,
+    "stock": 20,
+    "description": "Leather phone wallet with 3 card slots, fits most smartphones.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400"
+  },
+  {
+    "id": "250",
+    "name": "Automatic Ratchet Leather Belt",
+    "price": 699,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 22,
+    "description": "Full-grain leather belt with auto-ratchet buckle, cut to size.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "251",
+    "name": "Windproof Foldable Umbrella",
+    "price": 799,
+    "category": "accessories",
+    "rating": 4.6,
+    "stock": 25,
+    "description": "Compact windproof umbrella, auto open/close, UV50+ protection.",
+    "image": "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?w=400"
+  },
+  {
+    "id": "252",
+    "name": "Packing Cubes Set 4pc",
+    "price": 899,
+    "category": "accessories",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "4-piece packing cube set in S, M, L, XL, lightweight nylon.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "253",
+    "name": "Wax Canvas Toiletry Bag",
+    "price": 699,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Waxed canvas toiletry bag with waterproof lining and hook.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "254",
+    "name": "Silk Pocket Square Set 3pc",
+    "price": 499,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "3 x 100% silk pocket squares with hand-rolled edges.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "255",
+    "name": "Leather Watch Roll 3-slot",
+    "price": 1299,
+    "category": "accessories",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "3-slot leather watch roll with suede lining and snap closure.",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400"
+  },
+  {
+    "id": "256",
+    "name": "Neoprene Laptop Sleeve 15-inch",
+    "price": 699,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "Slim neoprene laptop sleeve with accessory pocket, 15-inch.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "257",
+    "name": "Leather Cable Organiser Roll",
+    "price": 849,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 16,
+    "description": "Leather cable roll with 5 elastic loops and press-stud closure.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "258",
+    "name": "Canvas Weekend Bag 40L",
+    "price": 1999,
+    "category": "accessories",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Waxed canvas duffle bag, 40L, full leather trim and base.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "259",
+    "name": "Metal Luggage Tags Set 4pc",
+    "price": 399,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "Set of 4 brushed stainless steel luggage tags with privacy cover.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "260",
+    "name": "Merino Wool Beanie",
+    "price": 699,
+    "category": "accessories",
+    "rating": 4.7,
+    "stock": 20,
+    "description": "100% merino wool beanie, ribbed knit, one size fits most.",
+    "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=400"
+  },
+  {
+    "id": "261",
+    "name": "Leather Long Wallet",
+    "price": 999,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Full-grain leather long wallet with 8 card slots and zip coin pocket.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "262",
+    "name": "Sunglasses Case Hard Shell",
+    "price": 349,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 35,
+    "description": "Hard shell sunglasses case with magnetic closure and cleaning cloth.",
+    "image": "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?w=400"
+  },
+  {
+    "id": "263",
+    "name": "Woven Straw Sun Hat",
+    "price": 899,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Natural straw sun hat with UPF50 and adjustable inner band.",
+    "image": "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?w=400"
+  },
+  {
+    "id": "264",
+    "name": "Crossbody Mini Bag Leather",
+    "price": 1499,
+    "category": "accessories",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Mini leather crossbody bag with adjustable strap, 3 card slots.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "265",
+    "name": "Cotton Canvas Cap",
+    "price": 499,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "6-panel cotton canvas cap with adjustable buckle strap.",
+    "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=400"
+  },
+  {
+    "id": "266",
+    "name": "Tie Clip Set 3pc Stainless",
+    "price": 499,
+    "category": "accessories",
+    "rating": 4.3,
+    "stock": 25,
+    "description": "Set of 3 stainless steel tie clips in silver, gold and gunmetal.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "267",
+    "name": "Knitted Fingerless Gloves",
+    "price": 549,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Merino wool fingerless gloves, touchscreen compatible, one size.",
+    "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=400"
+  },
+  {
+    "id": "268",
+    "name": "Leather Coin Purse",
+    "price": 399,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "Small full-grain leather coin purse with zip closure.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "269",
+    "name": "Silk Scrunchie Set 5pc",
+    "price": 349,
+    "category": "accessories",
+    "rating": 4.6,
+    "stock": 40,
+    "description": "Set of 5 100% silk hair scrunchies, reduces hair breakage.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400"
+  },
+  {
+    "id": "270",
+    "name": "Leather Key Organiser",
+    "price": 549,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "Slim leather key organiser holds 2\u20138 keys, silent and compact.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "271",
+    "name": "Dotted Notebook A5 240pg",
+    "price": 599,
+    "category": "Books Stationery",
+    "rating": 4.7,
+    "stock": 30,
+    "description": "100gsm dotted notebook, 240 pages, lay-flat binding, ribbon.",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"
+  },
+  {
+    "id": "272",
+    "name": "Stainless Fountain Pen Set",
+    "price": 1499,
+    "category": "Books Stationery",
+    "rating": 4.6,
+    "stock": 15,
+    "description": "Stainless fountain pen with converter and 5 ink cartridges.",
+    "image": "https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?w=400"
+  },
+  {
+    "id": "273",
+    "name": "Sticky Notes Pastel Set 10pc",
+    "price": 299,
+    "category": "Books Stationery",
+    "rating": 4.4,
+    "stock": 50,
+    "description": "10 pads of pastel sticky notes in assorted sizes.",
+    "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400"
+  },
+  {
+    "id": "274",
+    "name": "Dual-tip Highlighters 10pc",
+    "price": 449,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 40,
+    "description": "10 pastel highlighters with chisel and fine tips.",
+    "image": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?w=400"
+  },
+  {
+    "id": "275",
+    "name": "Washi Tape Assorted 15-set",
+    "price": 399,
+    "category": "Books Stationery",
+    "rating": 4.6,
+    "stock": 35,
+    "description": "15 rolls of decorative washi tape in various patterns and widths.",
+    "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400"
+  },
+  {
+    "id": "276",
+    "name": "Bamboo 5-section Desk Organiser",
+    "price": 999,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "5-section bamboo organiser with pen holder and phone stand.",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400"
+  },
+  {
+    "id": "277",
+    "name": "Complete Calligraphy Set",
+    "price": 899,
+    "category": "Books Stationery",
+    "rating": 4.4,
+    "stock": 15,
+    "description": "Calligraphy set with 6 nibs, 3 inks, pen holder and guide book.",
+    "image": "https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?w=400"
+  },
+  {
+    "id": "278",
+    "name": "Undated Weekly Planner A5",
+    "price": 699,
+    "category": "Books Stationery",
+    "rating": 4.7,
+    "stock": 22,
+    "description": "Undated weekly planner with habit tracker and goal-setting pages.",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"
+  },
+  {
+    "id": "279",
+    "name": "24-colour Watercolour Set",
+    "price": 1299,
+    "category": "Books Stationery",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Professional watercolour pan set, 24 colours with 3 brushes.",
+    "image": "https://images.unsplash.com/photo-1560785496-3c9d27877182?w=400"
+  },
+  {
+    "id": "280",
+    "name": "A4 Cartridge Sketchbook 80pg",
+    "price": 499,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "160gsm cartridge paper sketchbook, 80 pages, lay-flat spiral.",
+    "image": "https://images.unsplash.com/photo-1560785496-3c9d27877182?w=400"
+  },
+  {
+    "id": "281",
+    "name": "Mechanical Pencil Set 3pc",
+    "price": 699,
+    "category": "Books Stationery",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "0.3, 0.5 and 0.7mm mechanical pencils with extra leads.",
+    "image": "https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?w=400"
+  },
+  {
+    "id": "282",
+    "name": "Premium Letter Writing Set",
+    "price": 799,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Stationery set with 20 sheets, envelopes and wax seal kit.",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"
+  },
+  {
+    "id": "283",
+    "name": "A3 Magnetic Whiteboard",
+    "price": 1499,
+    "category": "Books Stationery",
+    "rating": 4.4,
+    "stock": 10,
+    "description": "A3 magnetic whiteboard with dry-erase markers and eraser.",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400"
+  },
+  {
+    "id": "284",
+    "name": "Bullet Journal Starter Kit",
+    "price": 1199,
+    "category": "Books Stationery",
+    "rating": 4.7,
+    "stock": 14,
+    "description": "Complete bullet journal kit with pens, stencils and stickers.",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"
+  },
+  {
+    "id": "285",
+    "name": "Gel Pen Set 0.5mm 20pc",
+    "price": 599,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "20 smooth-writing gel pens in assorted metallic and pastel ink.",
+    "image": "https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?w=400"
+  },
+  {
+    "id": "286",
+    "name": "Kraft Paper Notebook A6",
+    "price": 349,
+    "category": "Books Stationery",
+    "rating": 4.4,
+    "stock": 35,
+    "description": "Pocket-size kraft paper notebook, 128 pages, elastic closure.",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"
+  },
+  {
+    "id": "287",
+    "name": "Acrylic Paint Set 24 Colours",
+    "price": 899,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Heavy-body acrylic paint set, 24 colours in 75ml tubes.",
+    "image": "https://images.unsplash.com/photo-1560785496-3c9d27877182?w=400"
+  },
+  {
+    "id": "288",
+    "name": "Cork Board 60x40cm",
+    "price": 699,
+    "category": "Books Stationery",
+    "rating": 4.4,
+    "stock": 15,
+    "description": "Natural cork notice board with aluminium frame, 60x40cm.",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400"
+  },
+  {
+    "id": "289",
+    "name": "Fine Liner Pen Set 0.1mm 10pc",
+    "price": 499,
+    "category": "Books Stationery",
+    "rating": 4.6,
+    "stock": 25,
+    "description": "Archival ink fine liners, 10 widths from 0.1 to 0.8mm.",
+    "image": "https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?w=400"
+  },
+  {
+    "id": "290",
+    "name": "Hardcover Journal Ruled A5",
+    "price": 499,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 28,
+    "description": "Hardcover ruled journal, 192 pages, ribbon bookmark, A5.",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"
+  },
+  {
+    "id": "291",
+    "name": "Stamp and Ink Pad Set",
+    "price": 699,
+    "category": "Books Stationery",
+    "rating": 4.4,
+    "stock": 16,
+    "description": "10 botanical rubber stamps with 6-colour ink pad set.",
+    "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400"
+  },
+  {
+    "id": "292",
+    "name": "Transparent Ruler Set 3pc",
+    "price": 249,
+    "category": "Books Stationery",
+    "rating": 4.3,
+    "stock": 40,
+    "description": "Set of 3 clear acrylic rulers, 15, 30 and 45cm.",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400"
+  },
+  {
+    "id": "293",
+    "name": "Coloured Pencil Set 48pc",
+    "price": 999,
+    "category": "Books Stationery",
+    "rating": 4.7,
+    "stock": 14,
+    "description": "Professional coloured pencils, 48 colours, pre-sharpened.",
+    "image": "https://images.unsplash.com/photo-1560785496-3c9d27877182?w=400"
+  },
+  {
+    "id": "294",
+    "name": "Index Card Box with 200 Cards",
+    "price": 499,
+    "category": "Books Stationery",
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Wooden index card box with 200 blank cards and dividers.",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400"
+  },
+  {
+    "id": "295",
+    "name": "Book Stand Adjustable Bamboo",
+    "price": 799,
+    "category": "Books Stationery",
+    "rating": 4.6,
+    "stock": 14,
+    "description": "Adjustable bamboo book and tablet stand, 7 height positions.",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400"
+  },
+  {
+    "id": "296",
+    "name": "Compression Packing Cubes 6-set",
+    "price": 1299,
+    "category": "travel",
+    "rating": 4.7,
+    "stock": 18,
+    "description": "6-piece compression packing cubes, lightweight ripstop nylon.",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400"
+  },
+  {
+    "id": "297",
+    "name": "Memory Foam Travel Pillow",
+    "price": 999,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Ergonomic memory foam neck pillow with machine-washable cover.",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400"
+  },
+  {
+    "id": "298",
+    "name": "Universal Travel Adapter",
+    "price": 1499,
+    "category": "travel",
+    "rating": 4.6,
+    "stock": 16,
+    "description": "Universal adapter for 150+ countries with 4 USB and USB-C PD.",
+    "image": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400"
+  },
+  {
+    "id": "299",
+    "name": "Hanging Toiletry Bag",
+    "price": 899,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Water-resistant hanging toiletry bag with multiple compartments.",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400"
+  },
+  {
+    "id": "300",
+    "name": "Silicone Noise-reducing Earplugs",
+    "price": 499,
+    "category": "travel",
+    "rating": 4.3,
+    "stock": 35,
+    "description": "33dB soft silicone earplugs, reusable with carry case, 3 sizes.",
+    "image": "https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?w=400"
+  },
+  {
+    "id": "301",
+    "name": "Graduated Compression Travel Socks",
+    "price": 599,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Graduated 15-20mmHg compression socks for long flights, 2-pack.",
+    "image": "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=400"
+  },
+  {
+    "id": "302",
+    "name": "Hard Shell Cable Organiser",
+    "price": 549,
+    "category": "travel",
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Hard shell electronics organiser case with elastic loops.",
+    "image": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400"
+  },
+  {
+    "id": "303",
+    "name": "Digital Luggage Scale 50kg",
+    "price": 699,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "Digital luggage scale up to 50kg with backlit display and tare.",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400"
+  },
+  {
+    "id": "304",
+    "name": "RFID Passport Wallet",
+    "price": 849,
+    "category": "travel",
+    "rating": 4.7,
+    "stock": 18,
+    "description": "RFID-blocking passport wallet with document slots and pen loop.",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400"
+  },
+  {
+    "id": "305",
+    "name": "Mulberry Silk Sleep Mask",
+    "price": 499,
+    "category": "travel",
+    "rating": 4.6,
+    "stock": 30,
+    "description": "100% mulberry silk sleep mask with adjustable strap, multiple colours.",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400"
+  },
+  {
+    "id": "306",
+    "name": "Waterproof Roll-top Dry Bag 20L",
+    "price": 1299,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 12,
+    "description": "Waterproof dry bag, submersible to 10m, 20L, multiple colours.",
+    "image": "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=400"
+  },
+  {
+    "id": "307",
+    "name": "Portable Luggage Strap",
+    "price": 349,
+    "category": "travel",
+    "rating": 4.4,
+    "stock": 35,
+    "description": "TSA-approved luggage strap with combination lock, 180cm.",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400"
+  },
+  {
+    "id": "308",
+    "name": "Anti-theft Crossbody Travel Bag",
+    "price": 1799,
+    "category": "travel",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Slash-proof anti-theft crossbody bag with hidden pockets and RFID.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+  },
+  {
+    "id": "309",
+    "name": "Collapsible Water Bottle 500ml",
+    "price": 549,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "BPA-free collapsible silicone bottle, 500ml, with carabiner clip.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"
+  },
+  {
+    "id": "310",
+    "name": "Travel Journal Compact",
+    "price": 699,
+    "category": "travel",
+    "rating": 4.6,
+    "stock": 18,
+    "description": "Compact travel journal with world map pages, pockets and pen loop.",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400"
+  },
+  {
+    "id": "311",
+    "name": "Sandproof Beach Mat 200x200cm",
+    "price": 1299,
+    "category": "travel",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Quick-dry sandproof beach mat, 200x200cm, with carry bag.",
+    "image": "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=400"
+  },
+  {
+    "id": "312",
+    "name": "Waterproof Phone Case Universal",
+    "price": 499,
+    "category": "travel",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "Waterproof phone pouch with touch-responsive screen, up to 7-inch.",
+    "image": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400"
+  },
+  {
+    "id": "313",
+    "name": "First Aid Kit Travel 42pc",
+    "price": 699,
+    "category": "travel",
+    "rating": 4.6,
+    "stock": 15,
+    "description": "Compact 42-piece travel first aid kit in durable zip case.",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400"
+  },
+  {
+    "id": "314",
+    "name": "Portable Clothes Line 5m",
+    "price": 349,
+    "category": "travel",
+    "rating": 4.3,
+    "stock": 25,
+    "description": "Elastic clothesline with integrated clips, no hooks needed.",
+    "image": "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=400"
+  },
+  {
+    "id": "315",
+    "name": "Ultralight Packable Towel L",
+    "price": 599,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "Microfibre quick-dry travel towel, 80x160cm, with carry pouch.",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400"
+  },
+  {
+    "id": "316",
+    "name": "Stainless Steel Cutlery Set Travel",
+    "price": 449,
+    "category": "travel",
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Reusable stainless steel spork, knife and straw with carry case.",
+    "image": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400"
+  },
+  {
+    "id": "317",
+    "name": "Carry-on Packing Organiser",
+    "price": 799,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "Slim travel organiser for carry-on essentials and documents.",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400"
+  },
+  {
+    "id": "318",
+    "name": "Inflatable Travel Foot Rest",
+    "price": 799,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 12,
+    "description": "Inflatable foot hammock for airplane seats, relieves leg swelling.",
+    "image": "https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?w=400"
+  },
+  {
+    "id": "319",
+    "name": "Portable Door Lock Travel",
+    "price": 299,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Portable hotel door lock for extra security, works on most doors.",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400"
+  },
+  {
+    "id": "320",
+    "name": "Travel Shoe Bags 3-pack",
+    "price": 349,
+    "category": "travel",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "Water-resistant drawstring shoe bags, set of 3, various sizes.",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400"
+  },
+  {
+    "id": "321",
+    "name": "Dual Controller Charging Stand",
+    "price": 699,
+    "category": "gaming",
+    "rating": 4.6,
+    "stock": 18,
+    "description": "Dual controller charging dock with LED indicator, universal fit.",
+    "image": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=400"
+  },
+  {
+    "id": "322",
+    "name": "Aluminium Headset Stand USB Hub",
+    "price": 799,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "Aluminium headset stand with built-in 3-port USB hub.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=400"
+  },
+  {
+    "id": "323",
+    "name": "Extended XL Mouse Pad 900x400mm",
+    "price": 799,
+    "category": "gaming",
+    "rating": 4.7,
+    "stock": 20,
+    "description": "900x400mm desk mat with stitched edges, 3mm foam base.",
+    "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400"
+  },
+  {
+    "id": "324",
+    "name": "Polyhedral Dice Set 7pc",
+    "price": 499,
+    "category": "gaming",
+    "rating": 4.7,
+    "stock": 40,
+    "description": "7-piece polyhedral dice set for tabletop RPGs, 12 colour options.",
+    "image": "https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=400"
+  },
+  {
+    "id": "325",
+    "name": "5m Addressable RGB LED Strip",
+    "price": 999,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 22,
+    "description": "5m ARGB LED strip with app control and music sync, TV backlight.",
+    "image": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400"
+  },
+  {
+    "id": "326",
+    "name": "Memory Foam Keyboard Wrist Rest",
+    "price": 549,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "Memory foam wrist rest for full-size keyboard, non-slip base.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=400"
+  },
+  {
+    "id": "327",
+    "name": "Braided USB-C Controller Cable 3m",
+    "price": 499,
+    "category": "gaming",
+    "rating": 4.4,
+    "stock": 35,
+    "description": "3m braided USB-C controller cable with right-angle connector.",
+    "image": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=400"
+  },
+  {
+    "id": "328",
+    "name": "Board Game Component Organiser",
+    "price": 899,
+    "category": "gaming",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Modular stackable box insert for sorting board game components.",
+    "image": "https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=400"
+  },
+  {
+    "id": "329",
+    "name": "Retro USB Gamepad",
+    "price": 1199,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Retro-style USB gamepad with D-pad, turbo and slow-mo function.",
+    "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400"
+  },
+  {
+    "id": "330",
+    "name": "Premium Card Sleeves 200-pack",
+    "price": 299,
+    "category": "gaming",
+    "rating": 4.6,
+    "stock": 50,
+    "description": "Crystal clear hard card sleeves for 63x88mm trading cards.",
+    "image": "https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=400"
+  },
+  {
+    "id": "331",
+    "name": "Anti-fatigue Gaming Mat",
+    "price": 1299,
+    "category": "gaming",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Anti-fatigue standing mat for gaming setups, bevelled edges.",
+    "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400"
+  },
+  {
+    "id": "332",
+    "name": "Chair Lumbar Support Pillow",
+    "price": 699,
+    "category": "gaming",
+    "rating": 4.4,
+    "stock": 18,
+    "description": "Memory foam lumbar support cushion for gaming and office chairs.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=400"
+  },
+  {
+    "id": "333",
+    "name": "Game Cartridge Cases 20-pack",
+    "price": 399,
+    "category": "gaming",
+    "rating": 4.3,
+    "stock": 30,
+    "description": "Hard plastic game cartridge storage cases, 20-pack.",
+    "image": "https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=400"
+  },
+  {
+    "id": "334",
+    "name": "Arcade Stick Hard Carry Case",
+    "price": 1299,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 8,
+    "description": "Hard-shell carry case for arcade fight sticks, foam interior.",
+    "image": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400"
+  },
+  {
+    "id": "335",
+    "name": "Vertical Controller Stand 4-slot",
+    "price": 599,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Acrylic 4-slot vertical controller display stand, dust-free.",
+    "image": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=400"
+  },
+  {
+    "id": "336",
+    "name": "Gaming Glasses Blue Light",
+    "price": 999,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Blue light blocking gaming glasses, clear lens, anti-glare coat.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=400"
+  },
+  {
+    "id": "337",
+    "name": "Cable Sleeve Management Kit",
+    "price": 499,
+    "category": "gaming",
+    "rating": 4.4,
+    "stock": 25,
+    "description": "Flexible split cable sleeve in 2m lengths, 3-pack assorted sizes.",
+    "image": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400"
+  },
+  {
+    "id": "338",
+    "name": "Desk Cable Clips Adhesive 20pc",
+    "price": 199,
+    "category": "gaming",
+    "rating": 4.3,
+    "stock": 60,
+    "description": "Adhesive desk cable management clips, self-adhesive, 20-pack.",
+    "image": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400"
+  },
+  {
+    "id": "339",
+    "name": "Thumbstick Grip Caps 8pc",
+    "price": 249,
+    "category": "gaming",
+    "rating": 4.4,
+    "stock": 50,
+    "description": "Precision thumbstick grip caps for PS and Xbox controllers, 8pc.",
+    "image": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=400"
+  },
+  {
+    "id": "340",
+    "name": "Monitor Mount Single Arm",
+    "price": 1999,
+    "category": "gaming",
+    "rating": 4.7,
+    "stock": 8,
+    "description": "Single monitor arm mount, full motion, clamp or grommet mount.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=400"
+  },
+  {
+    "id": "341",
+    "name": "Tabletop RPG Terrain Set",
+    "price": 1499,
+    "category": "gaming",
+    "rating": 4.7,
+    "stock": 6,
+    "description": "28mm scale resin dungeon terrain set with walls, doors and floors.",
+    "image": "https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=400"
+  },
+  {
+    "id": "342",
+    "name": "Storage Tower for Switch Games",
+    "price": 699,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Stackable storage tower holds 16 Switch game cartridges.",
+    "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400"
+  },
+  {
+    "id": "343",
+    "name": "Headset Hook Under-desk",
+    "price": 349,
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "Under-desk headset hanger hook, no-drill clamp mount.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=400"
+  },
+  {
+    "id": "344",
+    "name": "Custom Keycap Set 104pc",
+    "price": 1999,
+    "category": "gaming",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "PBT double-shot keycaps, 104pc, multiple colourways available.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
+  },
+  {
+    "id": "345",
+    "name": "LED Monitor Backlight Kit",
+    "price": 799,
+    "category": "gaming",
+    "rating": 4.4,
+    "stock": 18,
+    "description": "USB powered LED bias lighting kit for monitors up to 32 inch.",
+    "image": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400"
+  },
+  {
+    "id": "346",
+    "name": "Assorted Succulent Trio",
+    "price": 599,
+    "category": "Plants Garden",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "3 assorted succulents in terracotta pots with drainage holes.",
+    "image": "https://images.unsplash.com/photo-1459156212016-c812468e2115?w=400"
+  },
+  {
+    "id": "347",
+    "name": "Self-watering Planter 20cm",
+    "price": 899,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 15,
+    "description": "Self-watering planter with visible water level indicator, 20cm.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "348",
+    "name": "Bonsai Starter Kit Complete",
+    "price": 1499,
+    "category": "Plants Garden",
+    "rating": 4.7,
+    "stock": 10,
+    "description": "Bonsai starter kit with tools, akadama soil and training wire.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "349",
+    "name": "Macrame Hanging Planter",
+    "price": 699,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Handmade macrame hanging planter for 10\u201315cm pots.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "350",
+    "name": "Premium Potting Mix 5L",
+    "price": 549,
+    "category": "Plants Garden",
+    "rating": 4.6,
+    "stock": 25,
+    "description": "Premium potting mix with perlite and slow-release fertiliser.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "351",
+    "name": "Copper Finish Plant Mister",
+    "price": 649,
+    "category": "Plants Garden",
+    "rating": 4.7,
+    "stock": 20,
+    "description": "Brass plant mister with copper lacquer finish, 500ml.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "352",
+    "name": "Wooden Raised Bed Grow Kit",
+    "price": 1999,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 8,
+    "description": "Cedar raised bed kit, 90x60cm, with soil and seed guide.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "353",
+    "name": "72-cell Seed Starting Tray",
+    "price": 799,
+    "category": "Plants Garden",
+    "rating": 4.4,
+    "stock": 15,
+    "description": "72-cell seed tray with humidity dome and heat mat.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "354",
+    "name": "Bypass Pruning Shears",
+    "price": 699,
+    "category": "Plants Garden",
+    "rating": 4.6,
+    "stock": 20,
+    "description": "Stainless steel bypass pruners with sap groove and safety lock.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "355",
+    "name": "Bamboo Plant Labels 50-pack",
+    "price": 299,
+    "category": "Plants Garden",
+    "rating": 4.4,
+    "stock": 40,
+    "description": "Pack of 50 bamboo plant labels with waterproof marker pen.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "356",
+    "name": "3-tray Worm Composter",
+    "price": 2499,
+    "category": "Plants Garden",
+    "rating": 4.6,
+    "stock": 6,
+    "description": "3-tray worm composting bin for kitchen scraps, odour-free.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "357",
+    "name": "9-pod Indoor Hydroponics Garden",
+    "price": 2999,
+    "category": "Plants Garden",
+    "rating": 4.7,
+    "stock": 8,
+    "description": "9-pod hydroponic garden with full-spectrum LED grow light.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "358",
+    "name": "Ceramic Drainage Saucers 4-set",
+    "price": 349,
+    "category": "Plants Garden",
+    "rating": 4.3,
+    "stock": 30,
+    "description": "Set of 4 ceramic plant saucers in assorted sizes.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "359",
+    "name": "Organic Slow-release Fertiliser",
+    "price": 499,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Organic slow-release fertiliser pellets for all plants, 500g.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "360",
+    "name": "Kokedama DIY Moss Ball Kit",
+    "price": 1099,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 10,
+    "description": "DIY kokedama kit with akadama clay, sphagnum moss and twine.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "361",
+    "name": "Long-reach Watering Can 2L",
+    "price": 799,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Galvanised steel watering can with long spout, 2L capacity.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "362",
+    "name": "Plant Stand Tiered 3-shelf",
+    "price": 1299,
+    "category": "Plants Garden",
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Bamboo 3-tier plant display stand, holds up to 6 pots.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "363",
+    "name": "Terracotta Pots Set 6pc",
+    "price": 799,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Set of 6 terracotta pots in graduated sizes with drainage holes.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "364",
+    "name": "Moisture Meter for Plants",
+    "price": 499,
+    "category": "Plants Garden",
+    "rating": 4.4,
+    "stock": 30,
+    "description": "3-in-1 soil moisture, pH and light meter, no batteries needed.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "365",
+    "name": "Air Plant Tillandsia Set 5pc",
+    "price": 699,
+    "category": "Plants Garden",
+    "rating": 4.7,
+    "stock": 15,
+    "description": "5 assorted air plants with no-soil care guide.",
+    "image": "https://images.unsplash.com/photo-1459156212016-c812468e2115?w=400"
+  },
+  {
+    "id": "366",
+    "name": "Propagation Tubes Set 5pc",
+    "price": 549,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 18,
+    "description": "5 glass propagation tubes on walnut wood rack for cuttings.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "367",
+    "name": "Seeding Soil Organic 10L",
+    "price": 599,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Peat-free organic seed starting soil, fine texture, 10L bag.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "368",
+    "name": "Garden Tool Set 3pc Stainless",
+    "price": 899,
+    "category": "Plants Garden",
+    "rating": 4.6,
+    "stock": 14,
+    "description": "3-piece stainless steel garden tool set: trowel, fork and transplanter.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "369",
+    "name": "Coir Fibre Hanging Basket Liner",
+    "price": 349,
+    "category": "Plants Garden",
+    "rating": 4.4,
+    "stock": 25,
+    "description": "Natural coir liner for 35cm hanging basket, pack of 3.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "370",
+    "name": "LED Grow Light Panel 45W",
+    "price": 1799,
+    "category": "Plants Garden",
+    "rating": 4.6,
+    "stock": 8,
+    "description": "Full-spectrum 45W LED grow light with timer, covers 60x60cm.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "371",
+    "name": "Window Box Planter 60cm",
+    "price": 699,
+    "category": "Plants Garden",
+    "rating": 4.4,
+    "stock": 14,
+    "description": "Self-watering window box planter, 60cm, with drainage holes.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "372",
+    "name": "Neem Oil Spray Organic 500ml",
+    "price": 499,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Cold-pressed neem oil spray for pest and fungal control, 500ml.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "373",
+    "name": "Mushroom Grow Kit Oyster",
+    "price": 799,
+    "category": "Plants Garden",
+    "rating": 4.7,
+    "stock": 12,
+    "description": "Ready-to-grow oyster mushroom kit, harvest in 10 days.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "374",
+    "name": "Cactus and Succulent Soil Mix",
+    "price": 449,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Well-draining cactus and succulent mix with pumice, 3L.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": "375",
+    "name": "Vertical Wall Planter 5-pocket",
+    "price": 999,
+    "category": "Plants Garden",
+    "rating": 4.4,
+    "stock": 10,
+    "description": "Felt vertical wall planter with 5 pockets and mounting kit.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "376",
+    "name": "Over-ear Studio Headphones",
+    "price": 5999,
+    "category": "electronics",
+    "rating": 4.8,
+    "stock": 6,
+    "description": "Closed-back studio headphones, 80 ohm, with detachable cable.",
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400"
+  },
+  {
+    "id": "377",
+    "name": "Adjustable Monitor Arm Single",
+    "price": 2499,
+    "category": "electronics",
+    "rating": 4.7,
+    "stock": 8,
+    "description": "Single monitor arm, full motion articulation, clamp mount.",
+    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=400"
+  },
+  {
+    "id": "378",
+    "name": "Portable Bluetooth Keyboard",
+    "price": 1399,
+    "category": "electronics",
+    "rating": 4.4,
+    "stock": 14,
+    "description": "Compact Bluetooth keyboard for tablets, 3-device pairing.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
+  },
+  {
+    "id": "379",
+    "name": "Platform Loafers Leather",
+    "price": 2999,
+    "category": "footwear",
+    "rating": 4.5,
+    "stock": 12,
+    "description": "Chunky platform loafers in genuine leather, 3cm platform sole.",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400"
+  },
+  {
+    "id": "380",
+    "name": "Bamboo Sock Set 5-pack",
+    "price": 549,
+    "category": "footwear",
+    "rating": 4.6,
+    "stock": 40,
+    "description": "Antibacterial bamboo fibre socks, odour-resistant, 5 colours.",
+    "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=400"
+  },
+  {
+    "id": "381",
+    "name": "Vacuum Flask 500ml",
+    "price": 799,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 30,
+    "description": "Double-wall stainless vacuum flask, 500ml, wide-mouth lid.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"
+  },
+  {
+    "id": "382",
+    "name": "Fermentation Crock 1L",
+    "price": 1499,
+    "category": "lifestyle",
+    "rating": 4.6,
+    "stock": 8,
+    "description": "Stoneware fermentation crock with water seal lid, 1L.",
+    "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+  },
+  {
+    "id": "383",
+    "name": "Adjustable Kettlebell 4\u201320kg",
+    "price": 6999,
+    "category": "fitness",
+    "rating": 4.7,
+    "stock": 5,
+    "description": "Adjustable kettlebell with quick-change dial, 4\u201320kg range.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+  },
+  {
+    "id": "384",
+    "name": "Yoga Knee Pad Cushion",
+    "price": 349,
+    "category": "fitness",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "Extra-thick foam knee pad for yoga and pilates, 6mm.",
+    "image": "https://images.unsplash.com/photo-1601925228008-8e01f06ca04f?w=400"
+  },
+  {
+    "id": "385",
+    "name": "Rattan Pendant Lamp 40cm",
+    "price": 1799,
+    "category": "Home Decor",
+    "rating": 4.6,
+    "stock": 7,
+    "description": "Handwoven rattan pendant lamp shade, 40cm, E27 fitting.",
+    "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400"
+  },
+  {
+    "id": "386",
+    "name": "Linen Duvet Cover Set King",
+    "price": 3999,
+    "category": "Home Decor",
+    "rating": 4.7,
+    "stock": 6,
+    "description": "Stonewashed linen duvet cover with 2 pillowcases, king size.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+  },
+  {
+    "id": "387",
+    "name": "Propolis Blemish Serum",
+    "price": 899,
+    "category": "skincare",
+    "rating": 4.6,
+    "stock": 16,
+    "description": "72% propolis extract serum for blemish control and healing.",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400"
+  },
+  {
+    "id": "388",
+    "name": "SPF50 Tinted Moisturiser",
+    "price": 1099,
+    "category": "skincare",
+    "rating": 4.5,
+    "stock": 14,
+    "description": "Tinted moisturiser with SPF50, buildable coverage, 5 shades.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400"
+  },
+  {
+    "id": "389",
+    "name": "Slim Cardholder Minimalist",
+    "price": 449,
+    "category": "accessories",
+    "rating": 4.5,
+    "stock": 35,
+    "description": "Ultra-slim 4-card holder in brushed aluminium, RFID block.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "390",
+    "name": "Leather Lanyard Keychain",
+    "price": 299,
+    "category": "accessories",
+    "rating": 4.4,
+    "stock": 40,
+    "description": "Slim leather lanyard with swivel clip for keys and cards.",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+  },
+  {
+    "id": "391",
+    "name": "Graph Paper Notebook A5",
+    "price": 449,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 25,
+    "description": "5mm graph paper notebook, 192 pages, lay-flat, A5.",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"
+  },
+  {
+    "id": "392",
+    "name": "Origami Paper Pack 200pc",
+    "price": 399,
+    "category": "Books Stationery",
+    "rating": 4.5,
+    "stock": 30,
+    "description": "200 sheets of double-sided origami paper in 20 patterns.",
+    "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400"
+  },
+  {
+    "id": "393",
+    "name": "Inflatable Neck Pillow Compact",
+    "price": 549,
+    "category": "travel",
+    "rating": 4.3,
+    "stock": 22,
+    "description": "Inflatable neck pillow that packs to fist-size, washable cover.",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400"
+  },
+  {
+    "id": "394",
+    "name": "Packing Folder Clothes Organiser",
+    "price": 699,
+    "category": "travel",
+    "rating": 4.5,
+    "stock": 16,
+    "description": "Flat packing folder for shirts and trousers, crease-free travel.",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400"
+  },
+  {
+    "id": "395",
+    "name": "Mechanical Switch Tester 9-key",
+    "price": 699,
+    "category": "gaming",
+    "rating": 4.6,
+    "stock": 15,
+    "description": "9-key mechanical switch tester with clear keycaps.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
+  },
+  {
+    "id": "396",
+    "name": "Foam Gaming Kneeling Chair",
+    "price": 2999,
+    "category": "gaming",
+    "rating": 4.4,
+    "stock": 5,
+    "description": "Ergonomic kneeling chair for gaming desk, adjustable height.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=400"
+  },
+  {
+    "id": "397",
+    "name": "Monstera Deliciosa Cutting",
+    "price": 899,
+    "category": "Plants Garden",
+    "rating": 4.7,
+    "stock": 12,
+    "description": "Rooted Monstera deliciosa cutting in 12cm pot, ready to grow.",
+    "image": "https://images.unsplash.com/photo-1459156212016-c812468e2115?w=400"
+  },
+  {
+    "id": "398",
+    "name": "Snake Plant Sansevieria 15cm",
+    "price": 699,
+    "category": "Plants Garden",
+    "rating": 4.8,
+    "stock": 15,
+    "description": "Hardy Sansevieria trifasciata in terracotta pot, 15cm height.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400"
+  },
+  {
+    "id": "399",
+    "name": "Pothos Golden Cutting Rooted",
+    "price": 499,
+    "category": "Plants Garden",
+    "rating": 4.7,
+    "stock": 18,
+    "description": "Golden pothos rooted cutting in 10cm nursery pot.",
+    "image": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=400"
+  },
+  {
+    "id": "400",
+    "name": "Leca Clay Balls 5L Hydro",
+    "price": 549,
+    "category": "Plants Garden",
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Expanded clay aggregate for hydroponics and semi-hydro, 5L.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
   }
 ]
