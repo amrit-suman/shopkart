@@ -11,7 +11,7 @@ const pool = new Pool({
   port: process.env.DB_PORT || 5432,
   database: process.env.DB_NAME || "shopkart",
   user: process.env.DB_USER || "shopkart_user",
-  password: process.env.DB_PASSWORD || "shopkart_pass",
+  password: process.env.DB_PASSWORD,
 });
 
 pool.on("connect", () => {

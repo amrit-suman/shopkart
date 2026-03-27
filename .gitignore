@@ -22,3 +22,7 @@ npm-debug.log*
 
 # Docker
 .docker/
+
+# User-uploaded files — never commit binary uploads
+# The uploads/ directory is created automatically by the server on startup
+backend/uploads/
