@@ -52,6 +52,9 @@ export function AuthProvider({ children }) {
     setUser(null);
   };
 
+  // Called after profile updates to sync user state without re-fetching token
+  const updateUser = (updatedUser) => setUser((prev) => ({ ...prev, ...updatedUser }));
+
   // Attach token to every axios request reactively when user changes
   useEffect(() => {
     const token = localStorage.getItem("token");
@@ -61,7 +64,7 @@ export function AuthProvider({ children }) {
   }, [user]);
 
   return (
-    <AuthContext.Provider value={{ user, loading, register, login, logout }}>
+    <AuthContext.Provider value={{ user, loading, register, login, logout, updateUser }}>
       {children}
     </AuthContext.Provider>
   );

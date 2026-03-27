@@ -16,7 +16,7 @@ export default function CheckoutPage() {
   const [form, setForm] = useState({
     name: user?.name ?? "",
     email: user?.email ?? "",
-    address: "",
+    address: user?.address ?? "",
   });
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");

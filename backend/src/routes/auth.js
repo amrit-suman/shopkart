@@ -49,7 +49,7 @@ router.post("/register", async (req, res, next) => {
     res.status(201).json({
       success: true,
       token,
-      user: { id: user.id, name: user.name, email: user.email },
+      user: { id: user.id, name: user.name, email: user.email, avatar: null, address: null, created_at: user.created_at },
     });
   } catch (err) {
     next(err);
@@ -80,7 +80,7 @@ router.post("/login", async (req, res, next) => {
     res.json({
       success: true,
       token,
-      user: { id: user.id, name: user.name, email: user.email },
+      user: { id: user.id, name: user.name, email: user.email, avatar: user.avatar ?? null, address: user.address ?? null, created_at: user.created_at },
     });
   } catch (err) {
     next(err);
@@ -91,7 +91,7 @@ router.post("/login", async (req, res, next) => {
 router.get("/me", protect, async (req, res, next) => {
   try {
     const result = await pool.query(
-      "SELECT id, name, email, created_at FROM users WHERE id = $1",
+      "SELECT id, name, email, avatar, address, created_at FROM users WHERE id = $1",
       [req.user.id],
     );
     res.json({ success: true, user: result.rows[0] });

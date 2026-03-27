@@ -1,5 +1,5 @@
 // frontend/src/components/layout/Navbar.jsx
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useCart } from "../../hooks/useCart.js";
 import styles from "./Navbar.module.css";
 import { useAuth } from "../../hooks/useAuth.js";
@@ -14,15 +14,24 @@ function CartIcon() {
   );
 }
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001";
+
 export default function Navbar() {
   const { cartCount, resetCart } = useCart();
   const { user, logout } = useAuth();
   const navigate = useNavigate();
+  const location = useLocation();
 
   const handleLogout = () => {
     logout();
     resetCart();
   };
+
+  const avatarSrc = user?.avatar
+    ? user.avatar.startsWith("http")
+      ? user.avatar
+      : `${API_URL}${user.avatar}`
+    : null;
 
   return (
     <nav className={styles.nav}>
@@ -34,9 +43,22 @@ export default function Navbar() {
         <div className={styles.actions}>
           {user ? (
             <>
-              <span className={styles.userName}>
-                Hi, {user.name.split(" ")[0]}
-              </span>
+              <button
+                className={`${styles.profileBtn} ${location.pathname === "/profile" ? styles.profileBtnActive : ""}`}
+                onClick={() => navigate("/profile")}
+                aria-label="My profile"
+              >
+                {avatarSrc ? (
+                  <img src={avatarSrc} alt={user.name} className={styles.navAvatar} />
+                ) : (
+                  <span className={styles.navAvatarFallback}>
+                    {user.name[0].toUpperCase()}
+                  </span>
+                )}
+                <span className={styles.userName}>
+                  {user.name.split(" ")[0]}
+                </span>
+              </button>
               <button className={styles.authBtn} onClick={handleLogout}>
                 Sign out
               </button>
