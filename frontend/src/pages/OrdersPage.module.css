@@ -1,0 +1,152 @@
+/* frontend/src/pages/OrdersPage.module.css */
+.title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin: 2rem 0 1.5rem;
+}
+
+.msg {
+  margin-top: 3rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.msgError {
+  margin-top: 3rem;
+  color: var(--color-danger);
+  text-align: center;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 4rem;
+  color: var(--color-text-muted);
+}
+
+.shopBtn {
+  padding: 0.6rem 1.5rem;
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius);
+  font-weight: 700;
+  transition: background 0.15s;
+}
+.shopBtn:hover {
+  background: var(--color-primary-dark);
+}
+
+/* Order list */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding-bottom: 3rem;
+}
+
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ref {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.date {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-top: 0.2rem;
+}
+
+.headerRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
+}
+
+.total {
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.statusBadge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+  text-transform: capitalize;
+}
+.status_confirmed { background: #dbeafe; color: #1d4ed8; }
+.status_shipped   { background: #fef9c3; color: #854d0e; }
+.status_delivered { background: #dcfce7; color: #15803d; }
+.status_cancelled { background: #fee2e2; color: #dc2626; }
+
+/* Items */
+.items {
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.itemName {
+  flex: 1;
+}
+
+.itemMeta {
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.itemTotal {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Footer */
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1.25rem;
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border);
+  font-size: 0.85rem;
+}
+
+.paymentMethod {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.payBadge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+}
+
+.payBadgeSuccess { background: #dcfce7; color: #15803d; }
+.payBadgePending { background: #fef9c3; color: #854d0e; }

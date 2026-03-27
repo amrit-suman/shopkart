@@ -59,6 +59,9 @@ export default function Navbar() {
                   {user.name.split(" ")[0]}
                 </span>
               </button>
+              <button className={styles.authBtn} onClick={() => navigate("/orders")}>
+                Orders
+              </button>
               <button className={styles.authBtn} onClick={handleLogout}>
                 Sign out
               </button>
