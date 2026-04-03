@@ -50,14 +50,5 @@ CREATE TABLE IF NOT EXISTS payments (
   created_at      TIMESTAMP     DEFAULT NOW()
 );
 
--- ── Seed products ─────────────────────────────────────────────────────────
-INSERT INTO products (name, description, price, category, rating, stock, image) VALUES
-  ('Wireless Noise-Cancelling Headphones', 'Premium over-ear headphones with 30-hour battery life and active noise cancellation.', 2999, 'electronics', 4.5, 15, 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400'),
-  ('Mechanical Keyboard',                 'TKL layout with Cherry MX Brown switches. USB-C, RGB backlit.',                          4599, 'electronics', 4.8,  8, 'https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400'),
-  ('Minimalist Leather Wallet',           'Slim bifold wallet. Genuine full-grain leather, holds 6 cards.',                         799,  'accessories', 4.3, 42, 'https://images.unsplash.com/photo-1627123424574-724758594e93?w=400'),
-  ('Running Shoes',                       'Lightweight with responsive foam sole. Available in sizes 6–13.',                        3499, 'footwear',    4.6, 20, 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400'),
-  ('Stainless Steel Water Bottle',        '1L double-walled insulated bottle. Keeps cold 24h, hot 12h.',                           649,  'lifestyle',   4.7, 60, 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400'),
-  ('Desk Lamp with USB Charging',         'LED with 5 colour temperatures, touch dimmer, and USB-A port.',                         1299, 'lifestyle',   4.4, 30, 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400'),
-  ('Yoga Mat',                            '6mm thick non-slip TPE mat with carrying strap. 183 x 61cm.',                           999,  'fitness',     4.5, 25, 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400'),
-  ('Ceramic Coffee Mug Set',              'Set of 2 handcrafted 350ml mugs. Microwave and dishwasher safe.',                       549,  'lifestyle',   4.2, 50, 'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400')
-ON CONFLICT DO NOTHING;
+-- Products are seeded via: npm run seed (backend/src/config/seed.js)
+-- This fetches 194 products from DummyJSON and populates this table.

@@ -6,6 +6,7 @@ import { ThemeProvider } from "./context/ThemeContext.jsx";
 import { useAuth } from "./hooks/useAuth.js";
 import Navbar from "./components/layout/Navbar.jsx";
 import Toast from "./components/layout/Toast.jsx";
+import ScrollRestoration from "./components/ScrollRestoration.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import ProductDetailPage from "./pages/ProductDetailPage.jsx";
 import CartPage from "./pages/CartPage.jsx";
@@ -29,6 +30,7 @@ export default function App() {
       <ThemeProvider>
       <AuthProvider>
         <CartProvider>
+          <ScrollRestoration />
           <Navbar />
           <Toast />
           <Routes>
