@@ -1,0 +1,202 @@
+/* frontend/src/pages/OrdersPage.module.css */
+.title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin: 2rem 0 1.5rem;
+}
+
+.msg {
+  margin-top: 3rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.msgError {
+  margin-top: 3rem;
+  color: var(--color-danger);
+  text-align: center;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 4rem;
+  color: var(--color-text-muted);
+}
+
+.shopBtn {
+  padding: 0.6rem 1.5rem;
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius);
+  font-weight: 700;
+  transition: background 0.15s;
+}
+.shopBtn:hover {
+  background: var(--color-primary-dark);
+}
+
+/* Order list */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding-bottom: 3rem;
+}
+
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* Header */
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ref {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.date {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-top: 0.2rem;
+}
+
+.headerRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
+}
+
+.total {
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.statusBadge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+  text-transform: capitalize;
+}
+.status_confirmed { background: var(--color-info-bg,    #dbeafe); color: var(--color-primary); }
+.status_shipped   { background: var(--color-warning-bg, #fef9c3); color: var(--color-warning,  #854d0e); }
+.status_delivered { background: var(--color-success-bg, #dcfce7); color: var(--color-success); }
+.status_cancelled { background: var(--color-danger-bg,  #fee2e2); color: var(--color-danger); }
+
+/* Items */
+.items {
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.itemImg {
+  width: 48px;
+  height: 48px;
+  border-radius: calc(var(--radius) - 2px);
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.itemImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.itemImgFallback {
+  font-size: 1.25rem;
+}
+
+.itemName {
+  flex: 1;
+  font-weight: 500;
+}
+
+.itemMeta {
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.itemTotal {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Transaction details */
+.txn {
+  padding: 0.9rem 1.25rem;
+  background: var(--color-bg);
+}
+
+.txnTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+  margin-bottom: 0.6rem;
+}
+
+.txnGrid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.4rem 1.25rem;
+  font-size: 0.875rem;
+  align-items: center;
+}
+
+.txnLabel {
+  color: var(--color-text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.txnRef {
+  font-family: monospace;
+  font-size: 0.8rem;
+  word-break: break-all;
+  color: var(--color-text);
+}
+
+.txnAmount {
+  font-weight: 700;
+}
+
+.payBadge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+}
+
+.payBadgeSuccess { background: var(--color-success-bg, #dcfce7); color: var(--color-success); }
+.payBadgePending { background: var(--color-warning-bg, #fef9c3); color: var(--color-warning,  #854d0e); }

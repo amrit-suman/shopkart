@@ -1,4 +1,5 @@
 /* frontend/src/pages/LoginPage.module.css */
+<<<<<<< HEAD
 .container {
   min-height: 100vh;
   display: flex;
@@ -9,10 +10,16 @@
 }
 
 .card {
+=======
+.wrap {
+  max-width: 400px;
+  margin: 4rem auto;
+>>>>>>> ui_dev
   background: var(--color-white);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: 2rem;
+<<<<<<< HEAD
   max-width: 400px;
   width: 100%;
   box-shadow: var(--shadow-md);
@@ -34,13 +41,35 @@
 .header p {
   color: var(--color-text-muted);
   font-size: 0.95rem;
+=======
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.error {
+  padding: 0.65rem 0.9rem;
+  background: var(--color-danger-bg, #fee2e2);
+  color: var(--color-danger);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+>>>>>>> ui_dev
 }
 
 .form {
   display: flex;
   flex-direction: column;
+<<<<<<< HEAD
   gap: 1.25rem;
   margin-bottom: 1.5rem;
+=======
+  gap: 1rem;
+>>>>>>> ui_dev
 }
 
 .field {
@@ -48,6 +77,7 @@
   flex-direction: column;
   gap: 0.4rem;
 }
+<<<<<<< HEAD
 
 .field label {
   font-size: 0.875rem;
@@ -60,16 +90,33 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   font-size: 0.95rem;
+=======
+.field label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.field input {
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+>>>>>>> ui_dev
   font-family: inherit;
   outline: none;
   transition: border-color 0.15s;
   background: var(--color-white);
+<<<<<<< HEAD
 }
 
+=======
+  color: var(--color-text);
+}
+>>>>>>> ui_dev
 .field input:focus {
   border-color: var(--color-primary);
 }
 
+<<<<<<< HEAD
 .field input:disabled {
   background: var(--color-bg);
   color: var(--color-text-muted);
@@ -116,10 +163,27 @@
 
 .submitBtn:disabled {
   background: var(--color-text-muted);
+=======
+.btn {
+  padding: 0.75rem;
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: background 0.15s;
+}
+.btn:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+}
+.btn:disabled {
+  opacity: 0.6;
+>>>>>>> ui_dev
   cursor: not-allowed;
 }
 
 .footer {
+<<<<<<< HEAD
   text-align: center;
   border-top: 1px solid var(--color-border);
   padding-top: 1rem;
@@ -155,4 +219,13 @@
   color: var(--color-text-muted);
   cursor: not-allowed;
   text-decoration: none;
+=======
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+.footer a {
+  color: var(--color-primary);
+  font-weight: 600;
+>>>>>>> ui_dev
 }

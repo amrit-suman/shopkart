@@ -1,9 +1,16 @@
+<<<<<<< HEAD
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+=======
+// frontend/src/pages/LoginPage.jsx
+import { useState } from "react";
+import { useNavigate, Link } from "react-router-dom";
+>>>>>>> ui_dev
 import { useAuth } from "../hooks/useAuth.js";
 import styles from "./LoginPage.module.css";
 
 export default function LoginPage() {
+<<<<<<< HEAD
   const navigate = useNavigate();
   const { login } = useAuth();
   const [isSignup, setIsSignup] = useState(false);
@@ -15,11 +22,22 @@ export default function LoginPage() {
 
   const HARDCODED_USERNAME = "amrit099";
   const HARDCODED_PASSWORD = "amrit990";
+=======
+  const { login } = useAuth();
+  const navigate = useNavigate();
+  const [form, setForm] = useState({ email: "", password: "" });
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
+
+  const handleChange = (e) =>
+    setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+>>>>>>> ui_dev
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
     setLoading(true);
+<<<<<<< HEAD
 
     try {
       if (isSignup) {
@@ -59,12 +77,20 @@ export default function LoginPage() {
       }
     } catch (err) {
       setError(err.message);
+=======
+    try {
+      await login(form.email, form.password);
+      navigate("/");
+    } catch (err) {
+      setError(err.response?.data?.error || "Login failed");
+>>>>>>> ui_dev
     } finally {
       setLoading(false);
     }
   };
 
   return (
+<<<<<<< HEAD
     <div className={styles.container}>
       <div className={styles.card}>
         <div className={styles.header}>
@@ -88,10 +114,32 @@ export default function LoginPage() {
             />
           </div>
 
+=======
+    <main className="container">
+      <div className={styles.wrap}>
+        <h1 className={styles.title}>Sign in</h1>
+
+        {error && <p className={styles.error}>{error}</p>}
+
+        <form className={styles.form} onSubmit={handleSubmit}>
+          <div className={styles.field}>
+            <label htmlFor="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              value={form.email}
+              onChange={handleChange}
+              required
+              placeholder="amrit@example.com"
+            />
+          </div>
+>>>>>>> ui_dev
           <div className={styles.field}>
             <label htmlFor="password">Password</label>
             <input
               id="password"
+<<<<<<< HEAD
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
@@ -149,5 +197,25 @@ export default function LoginPage() {
         </div>
       </div>
     </div>
+=======
+              name="password"
+              type="password"
+              value={form.password}
+              onChange={handleChange}
+              required
+              placeholder="••••••••"
+            />
+          </div>
+          <button className={styles.btn} type="submit" disabled={loading}>
+            {loading ? "Signing in..." : "Sign in"}
+          </button>
+        </form>
+
+        <p className={styles.footer}>
+          No account? <Link to="/register">Create one</Link>
+        </p>
+      </div>
+    </main>
+>>>>>>> ui_dev
   );
 }

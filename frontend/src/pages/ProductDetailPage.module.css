@@ -32,7 +32,7 @@
 .imageWrap {
   border-radius: var(--radius);
   overflow: hidden;
-  background: #f3f4f6;
+  background: var(--color-border);
   aspect-ratio: 1;
 }
 
@@ -78,7 +78,7 @@
   font-weight: 800;
 }
 .rating {
-  color: #f59e0b;
+  color: var(--color-warning, #f59e0b);
   font-weight: 600;
 }
 .stock {
@@ -109,6 +109,7 @@
   height: 36px;
   font-size: 1.1rem;
   background: var(--color-bg);
+  color: var(--color-text);
   transition: background 0.15s;
 }
 

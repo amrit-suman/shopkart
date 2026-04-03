@@ -67,6 +67,7 @@
   height: 30px;
   font-size: 1rem;
   background: var(--color-bg);
+  color: var(--color-text);
 }
 
 .qtyControl button:hover {

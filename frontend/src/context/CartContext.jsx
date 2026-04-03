@@ -60,14 +60,19 @@ export function CartProvider({ children }) {
       await fetchCart();
     } catch (err) {
       notify(err.response?.data?.error || "Failed to update cart", "error");
+      throw err; // re-throw so callers can distinguish success from failure
     } finally {
       setLoading(false);
     }
   };
 
   const removeFromCart = async (productId) => {
-    await updateQuantity(productId, 0);
-    notify("Item removed");
+    try {
+      await updateQuantity(productId, 0);
+      notify("Item removed");
+    } catch {
+      // error toast already shown by updateQuantity
+    }
   };
 
   const clearCart = async () => {
@@ -78,6 +83,12 @@ export function CartProvider({ children }) {
     } catch (_err) {
       notify("Failed to clear cart", "error");
     }
+  };
+
+  // Instantly wipe local cart state (used on logout — no API call needed)
+  const resetCart = () => {
+    setCartItems([]);
+    setCartTotal(0);
   };
 
   const cartCount = cartItems.reduce((sum, item) => sum + item.quantity, 0);
@@ -94,6 +105,7 @@ export function CartProvider({ children }) {
         updateQuantity,
         removeFromCart,
         clearCart,
+        resetCart,
       }}
     >
       {children}

@@ -36,7 +36,7 @@
 
 .error {
   padding: 0.65rem 0.9rem;
-  background: #fee2e2;
+  background: var(--color-danger-bg, #fee2e2);
   color: var(--color-danger);
   border-radius: var(--radius);
   font-size: 0.9rem;
@@ -63,6 +63,8 @@
   outline: none;
   transition: border-color 0.15s;
   resize: vertical;
+  background: var(--color-white);
+  color: var(--color-text);
 }
 
 .field input:focus,
@@ -118,4 +120,50 @@
   font-size: 1rem;
   padding-top: 0.75rem;
   border-top: 1px solid var(--color-border);
+}
+
+.paymentHeading {
+  margin-top: 0.5rem;
+}
+
+.paymentOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.paymentOption {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+.paymentOption:hover {
+  border-color: var(--color-primary);
+}
+
+.paymentSelected {
+  border-color: var(--color-primary);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.paymentRadio {
+  accent-color: var(--color-primary);
+  width: 16px;
+  height: 16px;
+}
+
+.paymentIcon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.paymentLabel {
+  font-size: 0.9rem;
+  font-weight: 600;
 }

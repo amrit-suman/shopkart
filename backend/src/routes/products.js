@@ -1,52 +1,74 @@
 // backend/src/routes/products.js
 import { Router } from "express";
-import products from "../data/inventory.js";
+import pool from "../config/db.js";
 import { AppError } from "../middleware/errorHandler.js";
 
 const router = Router();
 
-// GET /api/products
-router.get("/", (req, res) => {
+// GET /api/products  — filter, search, sort all handled in SQL
+router.get("/", async (req, res, next) => {
   const { category, search, sort } = req.query;
-  let result = [...products];
+
+  const params = [];
+  const conditions = [];
+  let p = 1;
 
   if (category) {
-    result = result.filter((p) => p.category === category);
+    conditions.push(`category = $${p++}`);
+    params.push(category);
   }
 
   if (search) {
-    const term = search.toLowerCase();
-    result = result.filter(
-      (p) =>
-        p.name.toLowerCase().includes(term) ||
-        p.description.toLowerCase().includes(term),
-    );
+    conditions.push(`(name ILIKE $${p} OR description ILIKE $${p})`);
+    params.push(`%${search}%`);
+    p++;
   }
 
-  if (sort === "price_asc") result.sort((a, b) => a.price - b.price);
-  if (sort === "price_desc") result.sort((a, b) => b.price - a.price);
-  if (sort === "rating") result.sort((a, b) => b.rating - a.rating);
+  const where = conditions.length ? `WHERE ${conditions.join(" AND ")}` : "";
 
-  res.json({ success: true, count: result.length, data: result });
+  const orderMap = {
+    price_asc:  "price ASC",
+    price_desc: "price DESC",
+    rating:     "rating DESC",
+  };
+  const order = `ORDER BY ${orderMap[sort] ?? "id ASC"}`;
+
+  try {
+    const { rows } = await pool.query(
+      `SELECT * FROM products ${where} ${order}`,
+      params,
+    );
+    res.json({ success: true, count: rows.length, data: rows });
+  } catch (err) {
+    next(err);
+  }
 });
 
 // GET /api/products/categories/list
-router.get("/categories/list", (req, res) => {
-  const categories = [...new Set(products.map((p) => p.category))];
-  res.json({ success: true, data: categories });
+router.get("/categories/list", async (req, res, next) => {
+  try {
+    const { rows } = await pool.query(
+      "SELECT DISTINCT category FROM products WHERE category IS NOT NULL ORDER BY category",
+    );
+    res.json({ success: true, data: rows.map((r) => r.category) });
+  } catch (err) {
+    next(err);
+  }
 });
 
 // GET /api/products/:id
-router.get("/:id", (req, res, next) => {
-  const product = products.find((p) => p.id === req.params.id);
-
-  if (!product) {
-    return next(
-      new AppError(`Product with id ${req.params.id} not found`, 404),
+router.get("/:id", async (req, res, next) => {
+  try {
+    const { rows } = await pool.query(
+      "SELECT * FROM products WHERE id = $1",
+      [req.params.id],
     );
+    if (rows.length === 0)
+      return next(new AppError(`Product ${req.params.id} not found`, 404));
+    res.json({ success: true, data: rows[0] });
+  } catch (err) {
+    next(err);
   }
-
-  res.json({ success: true, data: product });
 });
 
 export default router;
