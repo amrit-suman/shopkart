@@ -1,573 +1,359 @@
 # Shopkart
 
-A full-stack e-commerce web application built with React and Node.js. Users can browse products, manage a cart, place orders, and maintain a personal profile with photo upload.
+A full-stack e-commerce application built with React (Vite) on the frontend and Node.js/Express on the backend, backed by PostgreSQL and integrated with Razorpay for payments.
 
 ---
 
 ## Table of Contents
 
 - [Tech Stack](#tech-stack)
-- [Architecture Overview](#architecture-overview)
-- [Folder Structure](#folder-structure)
-- [Data Flow Diagrams](#data-flow-diagrams)
-- [Database Schema](#database-schema)
-- [API Reference](#api-reference)
-- [Frontend Pages & Components](#frontend-pages--components)
-- [State Management](#state-management)
-- [Setup & Running Locally](#setup--running-locally)
-- [Environment Variables](#environment-variables)
-- [Key Design Decisions](#key-design-decisions)
-- [Known Limitations](#known-limitations)
+- [Prerequisites](#prerequisites)
+- [Project Structure](#project-structure)
+- [Step-by-Step Setup](#step-by-step-setup)
+  - [Step 1 — Clone the Repository](#step-1--clone-the-repository)
+  - [Step 2 — Set Up PostgreSQL](#step-2--set-up-postgresql)
+  - [Step 3 — Configure Environment Variables](#step-3--configure-environment-variables)
+  - [Step 4 — Install Dependencies](#step-4--install-dependencies)
+  - [Step 5 — Seed the Database](#step-5--seed-the-database)
+  - [Step 6 — Start the Application](#step-6--start-the-application)
+- [Verifying the Setup](#verifying-the-setup)
+- [Available Scripts](#available-scripts)
+- [API Endpoints](#api-endpoints)
+- [Common Issues](#common-issues)
+- [Environment Variables Reference](#environment-variables-reference)
 
 ---
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Frontend | React 19, Vite 8, React Router v7, Axios, CSS Modules |
-| Backend | Node.js (ESM), Express v5 |
-| Database | PostgreSQL 16 (via `pg` pool) |
-| Auth | JWT (jsonwebtoken) + bcryptjs |
-| File Upload | Multer (disk storage) |
-| Cart Persistence | HTTP-only cookies |
-| Dev tooling | Vite HMR, nodemon, ESLint 9 |
+| Layer     | Technology                          |
+|-----------|-------------------------------------|
+| Frontend  | React 19, Vite, React Router, Axios |
+| Backend   | Node.js, Express 5, ES Modules      |
+| Database  | PostgreSQL                          |
+| Payments  | Razorpay                            |
+| Auth      | JWT (HTTP-only cookies)             |
 
 ---
 
-## Architecture Overview
+## Prerequisites
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                          BROWSER (localhost:5173)                    │
-│                                                                      │
-│  ┌──────────────────────────────────────────────────────────────┐   │
-│  │                        React App                              │   │
-│  │                                                               │   │
-│  │   BrowserRouter                                               │   │
-│  │   └── AuthProvider  (JWT · localStorage)                      │   │
-│  │       └── CartProvider  (cookie-backed cart state)            │   │
-│  │           ├── Navbar  (brand · auth buttons · cart icon)      │   │
-│  │           ├── Toast   (global notifications)                  │   │
-│  │           └── Routes                                          │   │
-│  │               ├── /                  HomePage                 │   │
-│  │               ├── /products/:id      ProductDetailPage        │   │
-│  │               ├── /cart              CartPage                 │   │
-│  │               ├── /checkout     *    CheckoutPage             │   │
-│  │               ├── /order-success *   OrderSuccessPage         │   │
-│  │               ├── /profile      *    ProfilePage              │   │
-│  │               ├── /login             LoginPage                │   │
-│  │               └── /register          RegisterPage             │   │
-│  │                                                               │   │
-│  │   * = ProtectedRoute (redirects to /login if not authed)      │   │
-│  └──────────────────────────────────────────────────────────────┘   │
-│                │  HTTP/JSON + cookies (Axios)                        │
-└────────────────┼────────────────────────────────────────────────────┘
-                 │
-                 │  CORS: http://localhost:5173
-                 │  credentials: true
-                 ▼
-┌─────────────────────────────────────────────────────────────────────┐
-│                     EXPRESS SERVER (localhost:3001)                  │
-│                                                                      │
-│   Middleware stack (applied in order)                                │
-│   ├── cors()            – origin whitelist + credentials             │
-│   ├── express.json()    – parse request bodies                       │
-│   ├── cookieParser()    – parse cart cookie                          │
-│   └── express.static()  – serve /uploads (avatar images)            │
-│                                                                      │
-│   Route modules                                                      │
-│   ├── /api/auth         – register · login · /me                     │
-│   ├── /api/profile      – get · update details · upload avatar       │
-│   ├── /api/products     – list (filter/sort/search) · detail         │
-│   ├── /api/cart         – get · add · update · clear  (cookie)       │
-│   └── /api/orders       – place order · list orders                  │
-│                                                                      │
-│   Middleware                                                         │
-│   ├── protect()         – JWT verification (Bearer token)            │
-│   └── errorHandler()    – centralised error responses (AppError)     │
-│                                                                      │
-│                │ pg Pool                  │ multer (disk)            │
-└───────────────┬┴──────────────────────────┴─────────────────────────┘
-                │                                   │
-                ▼                                   ▼
-┌──────────────────────────┐       ┌──────────────────────────────┐
-│   PostgreSQL :5432        │       │  backend/uploads/avatars/    │
-│   Database: shopkart      │       │  (served as static files)    │
-│                           │       └──────────────────────────────┘
-│   Tables                  │
-│   └── users               │
-│       ├── id              │
-│       ├── name            │
-│       ├── email           │
-│       ├── password (hash) │
-│       ├── avatar          │
-│       ├── address         │
-│       └── created_at      │
-└──────────────────────────┘
+Make sure the following are installed on your machine before you start:
 
-  ┌──────────────────────────────────────────────────┐
-  │  In-memory (resets on server restart)            │
-  │  ├── products[]   loaded from products.json      │
-  │  └── orders[]     placed orders (not persisted)  │
-  └──────────────────────────────────────────────────┘
+- [Node.js](https://nodejs.org/) v18 or higher
+- [npm](https://www.npmjs.com/) v9 or higher
+- [PostgreSQL](https://www.postgresql.org/download/) v14 or higher
+
+Verify your versions:
+
+```bash
+node -v
+npm -v
+psql --version
 ```
 
 ---
 
-## Folder Structure
+## Project Structure
 
 ```
 shopkart/
-│
 ├── backend/
 │   ├── src/
 │   │   ├── config/
-│   │   │   ├── db.js              PostgreSQL connection pool
-│   │   │   └── migrate.sql        ALTER TABLE migration (avatar + address)
-│   │   ├── data/
-│   │   │   ├── inventory.js       Mutable in-memory product array
-│   │   │   └── products.json      8 seed products (price in paise)
+│   │   │   ├── db.js            # PostgreSQL pool
+│   │   │   ├── migrate_v2.sql   # Schema (run once)
+│   │   │   ├── migrate.sql      # Profile columns migration (run once)
+│   │   │   └── seed.js          # Seeds products from DummyJSON API
 │   │   ├── middleware/
-│   │   │   ├── auth.js            protect() — JWT verification
-│   │   │   └── errorHandler.js    AppError class + global error handler
-│   │   └── routes/
-│   │       ├── auth.js            POST register/login, GET /me
-│   │       ├── profile.js         GET/PUT profile, POST avatar upload
-│   │       ├── products.js        GET list + categories + :id
-│   │       ├── cart.js            GET/POST/PATCH/DELETE (cookie-based)
-│   │       └── orders.js          POST place order, GET list
-│   ├── uploads/
-│   │   └── avatars/               Profile photo files (gitignored)
-│   ├── .env                       Local secrets (gitignored)
-│   ├── .env.example               Template for new developers
+│   │   ├── routes/
+│   │   └── server.js
+│   ├── uploads/                 # Auto-created by server (user avatars)
+│   ├── .env                     # Backend env vars (you create this)
 │   └── package.json
-│
-└── frontend/
-    └── src/
-        ├── components/
-        │   ├── layout/
-        │   │   ├── Navbar.jsx          Sticky nav — brand, auth, cart, profile
-        │   │   ├── Navbar.module.css
-        │   │   ├── Toast.jsx           Auto-dismissing notification (3s)
-        │   │   └── Toast.module.css
-        │   └── product/
-        │       ├── ProductCard.jsx     Grid card — image, price, add-to-cart
-        │       └── ProductCard.module.css
-        ├── context/
-        │   ├── AuthContext.jsx     user, loading, login/register/logout/updateUser
-        │   └── CartContext.jsx     cartItems, cartTotal, cartCount + actions
-        ├── hooks/
-        │   ├── useAuth.js          Typed accessor for AuthContext
-        │   ├── useCart.js          Typed accessor for CartContext
-        │   └── useFetch.js         Generic GET hook with abort + refetch
-        ├── pages/
-        │   ├── HomePage.jsx            Product grid + filter/sort/search
-        │   ├── ProductDetailPage.jsx
-        │   ├── CartPage.jsx
-        │   ├── CheckoutPage.jsx        Pre-filled from auth user profile
-        │   ├── OrderSuccessPage.jsx
-        │   ├── LoginPage.jsx
-        │   ├── RegisterPage.jsx
-        │   └── ProfilePage.jsx         Avatar upload, name, email, address
-        ├── utils/
-        │   └── formatPrice.js      Paise → ₹ (Intl.NumberFormat)
-        ├── App.jsx                 Router, providers, ProtectedRoute
-        ├── main.jsx
-        └── index.css               CSS variables, global resets
+├── frontend/
+│   ├── src/
+│   ├── .env                     # Frontend env vars (you create this)
+│   └── package.json
+└── README.md
 ```
 
 ---
 
-## Data Flow Diagrams
+## Step-by-Step Setup
 
-### Authentication Flow
-
-```
-User fills Login form
-        │
-        ▼
-LoginPage.handleSubmit()
-        │
-        ▼
-AuthContext.login(email, password)
-        │  POST /api/auth/login
-        ▼
-Backend validates credentials → bcrypt.compare()
-        │
-        ├─ FAIL → 401 "Invalid email or password"
-        │          ▲ displayed in form error state
-        │
-        └─ OK  → JWT signed (7d expiry)
-                  Response: { token, user: { id, name, email, avatar, address, created_at } }
-                        │
-                        ▼
-              localStorage.setItem("token")
-              setUser(user)
-              axios.defaults.headers.Authorization = "Bearer <token>"
-                        │
-                        ▼
-              navigate("/")  — Navbar shows avatar + name
-```
-
-### Cart Flow
-
-```
-User clicks "Add to cart"
-        │
-        ▼
-ProductCard.handleAddToCart()
-        │  POST /api/cart/add  { productId, quantity }
-        │  withCredentials: true  ← sends/receives cookie
-        ▼
-Backend merges item into shopkart_cart cookie (JSON array)
-        │
-        ▼
-CartContext.fetchCart()
-        │  GET /api/cart
-        ▼
-Backend enriches cookie items with current product data + calculates total
-Response: { items: [{ product, quantity }], total }
-        │
-        ▼
-CartContext state updated → cartCount badge re-renders in Navbar
-onAddToCart() called → useFetch refetches products (stock count updates)
-```
-
-### Checkout & Order Flow
-
-```
-CheckoutPage (protected — must be logged in)
-Pre-filled: name + email from AuthContext, address from user.address
-        │
-User submits form
-        │  POST /api/orders  { name, email, address }
-        │  withCredentials: true
-        ▼
-Backend:
-  1. Reads cart from cookie
-  2. Validates all items are in stock
-  3. Deducts quantities from in-memory products[]
-  4. Creates order: { id: "ORD-<timestamp>", items, total, delivery }
-  5. Clears cart cookie
-        │
-        ▼
-Frontend: clearCart() → navigate("/order-success?orderId=ORD-xxx")
-```
-
-### Profile & Avatar Upload Flow
-
-```
-ProfilePage loads → form pre-filled from AuthContext user object
-        │
-User clicks "Change photo" → hidden <input type="file"> triggered
-        │
-Client-side validation:
-  ├── file.type must start with "image/"
-  └── file.size must be ≤ 3 MB  (3 × 1024 × 1024 bytes)
-        │
-        │  POST /api/profile/avatar  (multipart/form-data)
-        │  Authorization: Bearer <token>
-        ▼
-Backend (Multer):
-  ├── fileFilter: rejects non-image MIME types
-  ├── limits.fileSize: 3 MB hard limit (returns 413 if exceeded)
-  ├── Deletes old avatar file (best-effort)
-  └── Saves new file → uploads/avatars/user-{id}-{timestamp}.ext
-        │
-        ▼
-DB: UPDATE users SET avatar = '/uploads/avatars/...' WHERE id = $1
-        │
-        ▼
-AuthContext.updateUser(data.user) — Navbar re-renders with new avatar instantly
-```
-
----
-
-## Database Schema
-
-```sql
--- Run once to create the users table
-CREATE TABLE users (
-  id          SERIAL PRIMARY KEY,
-  name        VARCHAR(255)        NOT NULL,
-  email       VARCHAR(255) UNIQUE NOT NULL,
-  password    VARCHAR(255)        NOT NULL,   -- bcrypt hash (12 rounds)
-  avatar      VARCHAR(255),                   -- path: /uploads/avatars/...
-  address     TEXT,                           -- default delivery address
-  created_at  TIMESTAMP DEFAULT NOW()
-);
-
--- Migration for existing installs (backend/src/config/migrate.sql)
-ALTER TABLE users
-  ADD COLUMN IF NOT EXISTS avatar  VARCHAR(255),
-  ADD COLUMN IF NOT EXISTS address TEXT;
-```
-
-> **Note:** Products, cart items, and orders are **not** stored in PostgreSQL.
-> Products live in `backend/src/data/products.json` (loaded into memory).
-> Orders are stored in a server-side array and reset on restart.
-
----
-
-## API Reference
-
-All endpoints are prefixed with `http://localhost:3001`.
-
-### Auth — `/api/auth`
-
-| Method | Path | Auth | Body | Description |
-|---|---|---|---|---|
-| POST | `/register` | — | `{ name, email, password }` | Create account. Password min 8 chars. |
-| POST | `/login` | — | `{ email, password }` | Sign in. Returns JWT + full user object. |
-| GET | `/me` | JWT | — | Returns current user from DB. |
-
-### Profile — `/api/profile`
-
-| Method | Path | Auth | Body / File | Description |
-|---|---|---|---|---|
-| GET | `/` | JWT | — | Get full profile (including avatar, address). |
-| PUT | `/` | JWT | `{ name, address }` | Update name and delivery address. |
-| POST | `/avatar` | JWT | `multipart/form-data` field `avatar` | Upload profile photo. Max 3 MB, images only. |
-
-### Products — `/api/products`
-
-| Method | Path | Auth | Query Params | Description |
-|---|---|---|---|---|
-| GET | `/` | — | `category`, `search`, `sort` | List products. Sort: `price_asc`, `price_desc`, `rating`. |
-| GET | `/categories/list` | — | — | Returns array of unique category strings. |
-| GET | `/:id` | — | — | Single product detail. |
-
-### Cart — `/api/cart` *(cookie-based)*
-
-| Method | Path | Auth | Body | Description |
-|---|---|---|---|---|
-| GET | `/` | — | — | Returns enriched cart items + total. |
-| POST | `/add` | — | `{ productId, quantity }` | Add or increment item. |
-| PATCH | `/update` | — | `{ productId, quantity }` | Set quantity. `0` removes the item. |
-| DELETE | `/clear` | — | — | Empty the cart. |
-
-### Orders — `/api/orders`
-
-| Method | Path | Auth | Body | Description |
-|---|---|---|---|---|
-| POST | `/` | — | `{ name, email, address }` | Place order. Validates stock, deducts, clears cart. |
-| GET | `/` | — | — | List all orders (in-memory). |
-
-### Error Response Shape
-
-```json
-{
-  "success": false,
-  "error": "Human-readable message",
-  "stack": "..."
-}
-```
-
-> `stack` is only included when `NODE_ENV=development`.
-
----
-
-## Frontend Pages & Components
-
-### Pages
-
-| Route | Component | Protected | Description |
-|---|---|---|---|
-| `/` | `HomePage` | No | Product grid with category chips, sort dropdown, debounced search |
-| `/products/:id` | `ProductDetailPage` | No | Full product info, quantity selector, add to cart |
-| `/cart` | `CartPage` | No | Line items, quantity controls, order summary |
-| `/checkout` | `CheckoutPage` | Yes | Delivery form (pre-filled from profile), order summary |
-| `/order-success` | `OrderSuccessPage` | Yes | Confirmation with order ID |
-| `/profile` | `ProfilePage` | Yes | Avatar upload, name/address edit, read-only email + join date |
-| `/login` | `LoginPage` | No | Sign-in form |
-| `/register` | `RegisterPage` | No | Account creation form |
-
-### Shared Components
-
-| Component | Purpose |
-|---|---|
-| `Navbar` | Sticky top bar. Shows avatar + first name when logged in, links to `/profile`. Cart badge with live count. |
-| `Toast` | Bottom-right notification. Auto-dismisses after 3s. Success and error variants. |
-| `ProductCard` | Reusable grid card. Calls `onAddToCart` callback after adding so stock count refreshes in the grid. |
-
----
-
-## State Management
-
-```
-┌─────────────────────────────────────────────────────┐
-│  AuthContext                                         │
-│  ─────────────────────────────────────────────────  │
-│  State:   user | loading                            │
-│  Actions: login() register() logout() updateUser()  │
-│                                                     │
-│  On mount:  validates token in localStorage         │
-│             via GET /api/auth/me                    │
-│  On login:  stores JWT in localStorage              │
-│             sets axios default Authorization header │
-│  On logout: removes token + calls resetCart()       │
-└─────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────┐
-│  CartContext                                         │
-│  ─────────────────────────────────────────────────  │
-│  State:   cartItems | cartTotal | cartCount         │
-│           loading | notification                    │
-│  Actions: addToCart() updateQuantity()              │
-│           removeFromCart() clearCart() resetCart()  │
-│           notify()                                  │
-│                                                     │
-│  On mount:  fetches cart via GET /api/cart          │
-│  Mutations: re-fetch cart after every API call      │
-│  Cookie:    managed entirely by the backend         │
-└─────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────┐
-│  useFetch(url)                                       │
-│  ─────────────────────────────────────────────────  │
-│  Local state per component: data | loading | error  │
-│  Aborts in-flight request on URL change or unmount  │
-│  refetch() increments tick to re-run the effect     │
-│  Clears data on URL change (no stale content flash) │
-└─────────────────────────────────────────────────────┘
-```
-
----
-
-## Setup & Running Locally
-
-### Prerequisites
-
-- Node.js 18+
-- Docker Desktop
-
-### 1. Clone the repo
+### Step 1 — Clone the Repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/<your-username>/shopkart.git
 cd shopkart
 ```
 
-### 2. Start PostgreSQL with Docker
+---
+
+### Step 2 — Set Up PostgreSQL
+
+#### 2a. Start PostgreSQL
+
+Make sure your PostgreSQL service is running:
 
 ```bash
-docker run -d \
-  --name shopkart-postgres \
-  -e POSTGRES_DB=shopkart \
-  -e POSTGRES_USER=shopkart_user \
-  -e POSTGRES_PASSWORD=shopkart_pass \
-  -p 5432:5432 \
-  postgres:16
+# macOS (Homebrew)
+brew services start postgresql
+
+# Ubuntu / Debian
+sudo systemctl start postgresql
+
+# Windows
+# Start via Services panel or pgAdmin
 ```
 
-### 3. Create the database table
+#### 2b. Create the database and user
+
+Connect to PostgreSQL as the superuser:
 
 ```bash
-docker exec -it shopkart-postgres psql -U shopkart_user -d shopkart -c "
-CREATE TABLE users (
-  id         SERIAL PRIMARY KEY,
-  name       VARCHAR(255) NOT NULL,
-  email      VARCHAR(255) UNIQUE NOT NULL,
-  password   VARCHAR(255) NOT NULL,
-  avatar     VARCHAR(255),
-  address    TEXT,
-  created_at TIMESTAMP DEFAULT NOW()
-);"
+psql -U postgres
 ```
 
-> **Existing install?** Run the migration instead:
-> ```bash
-> docker exec -i shopkart-postgres psql -U shopkart_user -d shopkart < backend/src/config/migrate.sql
-> ```
+Run the following SQL commands:
 
-### 4. Configure backend environment
+```sql
+CREATE USER shopkart_user WITH PASSWORD 'shopkart_pass';
+CREATE DATABASE shopkart OWNER shopkart_user;
+GRANT ALL PRIVILEGES ON DATABASE shopkart TO shopkart_user;
+\q
+```
+
+#### 2c. Run the schema migration
+
+This creates all the required tables (`users`, `products`, `orders`, `order_items`, `payments`):
 
 ```bash
-cp backend/.env.example backend/.env
-# Open backend/.env and set a strong JWT_SECRET
+psql -U shopkart_user -d shopkart -f backend/src/config/migrate_v2.sql
 ```
 
-### 5. Install dependencies
+Then run the profile columns migration to add `avatar` and `address` to the users table:
 
 ```bash
-# Backend
-cd backend && npm install
-
-# Frontend
-cd ../frontend && npm install
+psql -U shopkart_user -d shopkart -f backend/src/config/migrate.sql
 ```
 
-### 6. Start both servers
-
-```bash
-# Terminal 1 — backend (port 3001)
-cd backend && npm run dev
-
-# Terminal 2 — frontend (port 5173)
-cd frontend && npm run dev
-```
-
-Open **http://localhost:5173**
+You will be prompted for the password (`shopkart_pass`) for each command.
 
 ---
 
-## Environment Variables
+### Step 3 — Configure Environment Variables
+
+#### Backend — `backend/.env`
+
+Create the file `backend/.env` with the following content:
+
+```env
+PORT=3001
+NODE_ENV=development
+FRONTEND_URL=http://localhost:5173
+
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=shopkart
+DB_USER=shopkart_user
+DB_PASSWORD=shopkart_pass
+
+JWT_SECRET=replace_this_with_a_long_random_secret
+JWT_EXPIRES_IN=7d
+
+RAZORPAY_KEY_ID=your_razorpay_key_id
+RAZORPAY_KEY_SECRET=your_razorpay_key_secret
+```
+
+> **JWT_SECRET**: Generate a strong secret by running:
+> ```bash
+> node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"
+> ```
+>
+> **Razorpay keys**: Sign up at [razorpay.com](https://razorpay.com), go to **Settings > API Keys**, and generate a test key pair. Use test keys (`rzp_test_...`) for local development.
+
+#### Frontend — `frontend/.env`
+
+Create the file `frontend/.env` with the following content:
+
+```env
+VITE_API_URL=http://localhost:3001
+```
+
+---
+
+### Step 4 — Install Dependencies
+
+Run `npm install` in both `backend/` and `frontend/`. You can open two terminals and run them simultaneously:
+
+```bash
+# Terminal 1 — Backend
+cd backend
+npm install
+
+# Terminal 2 — Frontend
+cd frontend
+npm install
+```
+
+---
+
+### Step 5 — Seed the Database
+
+The product catalog is fetched from the [DummyJSON API](https://dummyjson.com) and inserted into your local database. Run this once from the `backend/` directory:
+
+```bash
+cd backend
+npm run seed
+```
+
+Expected output:
+
+```
+Fetching products from DummyJSON…
+Fetched 194 products.
+Seeded 194 products successfully.
+```
+
+> Re-running the seed command will truncate and re-insert all products.
+
+---
+
+### Step 6 — Start the Application
+
+You need two terminals running simultaneously.
+
+#### Terminal 1 — Backend
+
+```bash
+cd backend
+npm run dev
+```
+
+Expected output:
+
+```
+Server running on http://localhost:3001
+Connected to PostgreSQL
+```
+
+#### Terminal 2 — Frontend
+
+```bash
+cd frontend
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser. You should see the Shopkart homepage with products loaded.
+
+---
+
+## Verifying the Setup
+
+Confirm the backend is healthy:
+
+```bash
+curl http://localhost:3001/health
+# Expected: {"status":"ok","timestamp":"..."}
+```
+
+---
+
+## Available Scripts
+
+### Backend (`backend/`)
+
+| Command         | Description                                   |
+|-----------------|-----------------------------------------------|
+| `npm run dev`   | Start server with hot-reload (nodemon)         |
+| `npm start`     | Start server without hot-reload               |
+| `npm run seed`  | Seed products from DummyJSON into PostgreSQL   |
+
+### Frontend (`frontend/`)
+
+| Command           | Description                          |
+|-------------------|--------------------------------------|
+| `npm run dev`     | Start Vite dev server                |
+| `npm run build`   | Build for production (outputs `dist/`)|
+| `npm run preview` | Preview the production build         |
+| `npm run lint`    | Run ESLint                           |
+
+---
+
+## API Endpoints
+
+| Method | Path                          | Description                   | Auth Required |
+|--------|-------------------------------|-------------------------------|---------------|
+| GET    | `/health`                     | Health check                  | No            |
+| POST   | `/api/auth/register`          | Register a new user           | No            |
+| POST   | `/api/auth/login`             | Login and receive JWT cookie  | No            |
+| POST   | `/api/auth/logout`            | Clear JWT cookie              | Yes           |
+| GET    | `/api/auth/me`                | Get current user              | Yes           |
+| GET    | `/api/products`               | List all products             | No            |
+| GET    | `/api/products/:id`           | Get a single product          | No            |
+| GET    | `/api/cart`                   | Get user's cart               | Yes           |
+| POST   | `/api/cart`                   | Add item to cart              | Yes           |
+| DELETE | `/api/cart/:id`               | Remove item from cart         | Yes           |
+| GET    | `/api/orders`                 | Get user's orders             | Yes           |
+| POST   | `/api/orders`                 | Place an order                | Yes           |
+| GET    | `/api/profile`                | Get user profile              | Yes           |
+| PUT    | `/api/profile`                | Update profile / upload avatar| Yes           |
+| POST   | `/api/razorpay/create-order`  | Create Razorpay order         | Yes           |
+| POST   | `/api/razorpay/verify`        | Verify Razorpay payment       | Yes           |
+
+---
+
+## Common Issues
+
+**`ECONNREFUSED` on backend startup**
+PostgreSQL is not running. Start it:
+```bash
+# macOS
+brew services start postgresql
+# Linux
+sudo systemctl start postgresql
+```
+
+**`relation "products" does not exist`**
+The migration hasn't been run. Follow Step 2c.
+
+**Products page is empty**
+The seed hasn't been run. Follow Step 5.
+
+**Razorpay checkout not opening**
+Ensure `RAZORPAY_KEY_ID` and `RAZORPAY_KEY_SECRET` are correctly set in `backend/.env` and that you are using test keys (`rzp_test_...`) for local development.
+
+**CORS errors in the browser**
+Ensure `FRONTEND_URL` in `backend/.env` exactly matches the URL your frontend is on (including port), e.g. `http://localhost:5173`.
+
+**`password authentication failed for user "shopkart_user"`**
+The `DB_PASSWORD` in `backend/.env` does not match the password set in Step 2b.
+
+---
+
+## Environment Variables Reference
 
 ### Backend (`backend/.env`)
 
-| Variable | Default | Required | Description |
-|---|---|---|---|
-| `PORT` | `3001` | No | Express server port |
-| `NODE_ENV` | `development` | No | Enables stack traces in error responses |
-| `FRONTEND_URL` | `http://localhost:5173` | No | CORS allowed origin |
-| `DB_HOST` | `localhost` | Yes | PostgreSQL host |
-| `DB_PORT` | `5432` | Yes | PostgreSQL port |
-| `DB_NAME` | `shopkart` | Yes | Database name |
-| `DB_USER` | `shopkart_user` | Yes | Database user |
-| `DB_PASSWORD` | — | Yes | Database password |
-| `JWT_SECRET` | — | **Yes** | Secret key for signing tokens — use a long random string |
-| `JWT_EXPIRES_IN` | `7d` | No | Token lifetime |
+| Variable              | Required | Default                 | Description                        |
+|-----------------------|----------|-------------------------|------------------------------------|
+| `PORT`                | No       | `3001`                  | Port the Express server listens on |
+| `NODE_ENV`            | No       | `development`           | `development` or `production`      |
+| `FRONTEND_URL`        | No       | `http://localhost:5173` | Allowed CORS origin                |
+| `DB_HOST`             | No       | `localhost`             | PostgreSQL host                    |
+| `DB_PORT`             | No       | `5432`                  | PostgreSQL port                    |
+| `DB_NAME`             | Yes      | —                       | PostgreSQL database name           |
+| `DB_USER`             | Yes      | —                       | PostgreSQL user                    |
+| `DB_PASSWORD`         | Yes      | —                       | PostgreSQL password                |
+| `JWT_SECRET`          | Yes      | —                       | Secret for signing JWT tokens      |
+| `JWT_EXPIRES_IN`      | No       | `7d`                    | JWT expiry duration                |
+| `RAZORPAY_KEY_ID`     | Yes      | —                       | Razorpay API key ID                |
+| `RAZORPAY_KEY_SECRET` | Yes      | —                       | Razorpay API key secret            |
 
-### Frontend (`frontend/.env` — optional)
+### Frontend (`frontend/.env`)
 
-| Variable | Default | Description |
-|---|---|---|
-| `VITE_API_URL` | `http://localhost:3001` | Backend base URL |
-
----
-
-## Key Design Decisions
-
-**Prices stored in paise**
-All prices are integers in paise (1/100th of a rupee) to avoid floating-point arithmetic errors. `formatPrice()` converts to ₹ display using `Intl.NumberFormat`.
-
-**Cart in HTTP-only cookies**
-The cart is stored as a JSON cookie managed entirely by the backend. HTTP-only prevents XSS access. No login is required to have a cart. The backend enriches cart items with live product data on every `GET /api/cart` to always reflect current prices and stock.
-
-**JWT in localStorage**
-The JWT is stored in localStorage (not a cookie) to avoid CSRF concerns and to keep auth separate from the cart cookie. The token is attached to all axios requests via `axios.defaults.headers.Authorization`, set reactively in a `useEffect` that watches the `user` state.
-
-**Protected routes use a `loading` guard**
-`ProtectedRoute` returns `null` while `AuthContext.loading` is true (i.e., while the stored token is being validated against the backend on first load). This prevents a flash-redirect to `/login` for legitimate returning users.
-
-**Avatar stored on disk, path in DB**
-Uploaded avatars are written to `backend/uploads/avatars/` and served as static files via `express.static`. The DB stores only the relative path (e.g. `/uploads/avatars/user-1-1234567890.jpg`). Old files are deleted on re-upload to avoid accumulation.
-
-**Full user returned on login**
-The login and register API responses return the complete user object (`avatar`, `address`, `created_at` included). This ensures the profile page is fully populated immediately after login without requiring a second round-trip to `/api/auth/me`.
-
----
-
-## Known Limitations
-
-| Area | Limitation |
-|---|---|
-| Orders | Stored in-memory — lost on server restart. Needs a `orders` DB table. |
-| Stock | Decremented in-memory — resets on restart. Needs DB persistence. |
-| Cart | Not associated with a user account — shared by anyone on the same browser. |
-| Search | Filtered in-memory on the backend — will not scale to large catalogues. |
-| Product images | Unsplash URLs — require internet access to display. |
-| Auth | No password reset or email verification flow. |
-| Payments | No payment gateway — orders are placed directly without charging. |
-| File storage | Avatars stored on local disk — not suitable for multi-instance deployments. Use S3 or similar for production. |
+| Variable       | Required | Default                 | Description             |
+|----------------|----------|-------------------------|-------------------------|
+| `VITE_API_URL` | Yes      | `http://localhost:3001` | Backend API base URL    |
