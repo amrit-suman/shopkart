@@ -27,29 +27,39 @@ A full-stack e-commerce application built with React (Vite) on the frontend and 
 
 ## Screenshots
 
-### Home — Light Mode
-![Home Light](docs/screenshots/01_home_light.png)
-
-### Home — Dark Mode
-![Home Dark](docs/screenshots/02_home_dark.png)
+### Home
+| Light | Dark |
+|-------|------|
+| ![Home Light](docs/screenshots/01_home_light.png) | ![Home Dark](docs/screenshots/02_home_dark.png) |
 
 ### Register
-![Register](docs/screenshots/03_register.png)
+![Register](docs/screenshots/03_register_light.png)
 
 ### Sign In
-![Sign In](docs/screenshots/04_login.png)
+![Sign In](docs/screenshots/04_login_light.png)
 
 ### Cart
-![Cart](docs/screenshots/07_cart_with_item.png)
+| Light | Dark |
+|-------|------|
+| ![Cart Light](docs/screenshots/07_cart_light.png) | ![Cart Dark](docs/screenshots/07_cart_dark.png) |
 
 ### Checkout
-![Checkout](docs/screenshots/08_checkout.png)
+| Light | Dark |
+|-------|------|
+| ![Checkout Light](docs/screenshots/08_checkout_light.png) | ![Checkout Dark](docs/screenshots/08_checkout_dark.png) |
+
+### Razorpay Payment
+| Light | Dark |
+|-------|------|
+| ![Razorpay Light](docs/screenshots/11_razorpay_light.png) | ![Razorpay Dark](docs/screenshots/11_razorpay_dark.png) |
 
 ### My Orders
-![Orders](docs/screenshots/09_orders.png)
+![Orders](docs/screenshots/09_orders_light.png)
 
 ### Profile
-![Profile](docs/screenshots/10_profile.png)
+| Light | Dark |
+|-------|------|
+| ![Profile Light](docs/screenshots/10_profile_light.png) | ![Profile Dark](docs/screenshots/10_profile_dark.png) |
 
 ---
 
