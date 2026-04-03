@@ -6,6 +6,7 @@ A full-stack e-commerce application built with React (Vite) on the frontend and 
 
 ## Table of Contents
 
+- [Screenshots](#screenshots)
 - [Tech Stack](#tech-stack)
 - [Prerequisites](#prerequisites)
 - [Project Structure](#project-structure)
@@ -21,6 +22,34 @@ A full-stack e-commerce application built with React (Vite) on the frontend and 
 - [API Endpoints](#api-endpoints)
 - [Common Issues](#common-issues)
 - [Environment Variables Reference](#environment-variables-reference)
+
+---
+
+## Screenshots
+
+### Home — Light Mode
+![Home Light](docs/screenshots/01_home_light.png)
+
+### Home — Dark Mode
+![Home Dark](docs/screenshots/02_home_dark.png)
+
+### Register
+![Register](docs/screenshots/03_register.png)
+
+### Sign In
+![Sign In](docs/screenshots/04_login.png)
+
+### Cart
+![Cart](docs/screenshots/07_cart_with_item.png)
+
+### Checkout
+![Checkout](docs/screenshots/08_checkout.png)
+
+### My Orders
+![Orders](docs/screenshots/09_orders.png)
+
+### Profile
+![Profile](docs/screenshots/10_profile.png)
 
 ---
 
