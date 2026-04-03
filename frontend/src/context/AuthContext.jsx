@@ -1,40 +1,3 @@
-<<<<<<< HEAD
-/* eslint-disable react-refresh/only-export-components */
-import { createContext, useState, useEffect } from "react";
-
-export const AuthContext = createContext(null);
-
-export function AuthProvider({ children }) {
-  const [user, setUser] = useState(null);
-  const [loading, setLoading] = useState(true);
-
-  // Load user from localStorage on mount
-  useEffect(() => {
-    const storedUser = localStorage.getItem("user");
-    if (storedUser) {
-      try {
-        setUser(JSON.parse(storedUser));
-      } catch {
-        localStorage.removeItem("user");
-      }
-    }
-    setLoading(false);
-  }, []);
-
-  const login = (username) => {
-    const userData = { username, loginTime: new Date().toISOString() };
-    setUser(userData);
-    localStorage.setItem("user", JSON.stringify(userData));
-  };
-
-  const logout = () => {
-    setUser(null);
-    localStorage.removeItem("user");
-  };
-
-  return (
-    <AuthContext.Provider value={{ user, loading, login, logout }}>
-=======
 // frontend/src/context/AuthContext.jsx
 import { createContext, useState, useEffect } from "react";
 import axios from "axios";
@@ -90,7 +53,8 @@ export function AuthProvider({ children }) {
   };
 
   // Called after profile updates to sync user state without re-fetching token
-  const updateUser = (updatedUser) => setUser((prev) => ({ ...prev, ...updatedUser }));
+  const updateUser = (updatedUser) =>
+    setUser((prev) => ({ ...prev, ...updatedUser }));
 
   // Attach token to every axios request reactively when user changes
   useEffect(() => {
@@ -101,8 +65,9 @@ export function AuthProvider({ children }) {
   }, [user]);
 
   return (
-    <AuthContext.Provider value={{ user, loading, register, login, logout, updateUser }}>
->>>>>>> ui_dev
+    <AuthContext.Provider
+      value={{ user, loading, register, login, logout, updateUser }}
+    >
       {children}
     </AuthContext.Provider>
   );

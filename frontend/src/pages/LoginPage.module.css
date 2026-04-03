@@ -1,47 +1,11 @@
 /* frontend/src/pages/LoginPage.module.css */
-<<<<<<< HEAD
-.container {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-  background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
-}
-
-.card {
-=======
 .wrap {
   max-width: 400px;
   margin: 4rem auto;
->>>>>>> ui_dev
   background: var(--color-white);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: 2rem;
-<<<<<<< HEAD
-  max-width: 400px;
-  width: 100%;
-  box-shadow: var(--shadow-md);
-}
-
-.header {
-  text-align: center;
-  margin-bottom: 2rem;
-}
-
-.header h1 {
-  font-size: 1.8rem;
-  font-weight: 800;
-  color: var(--color-primary);
-  letter-spacing: -0.5px;
-  margin-bottom: 0.5rem;
-}
-
-.header p {
-  color: var(--color-text-muted);
-  font-size: 0.95rem;
-=======
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
@@ -58,18 +22,12 @@
   color: var(--color-danger);
   border-radius: var(--radius);
   font-size: 0.875rem;
->>>>>>> ui_dev
 }
 
 .form {
   display: flex;
   flex-direction: column;
-<<<<<<< HEAD
-  gap: 1.25rem;
-  margin-bottom: 1.5rem;
-=======
   gap: 1rem;
->>>>>>> ui_dev
 }
 
 .field {
@@ -77,20 +35,6 @@
   flex-direction: column;
   gap: 0.4rem;
 }
-<<<<<<< HEAD
-
-.field label {
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--color-text);
-}
-
-.field input {
-  padding: 0.65rem 0.9rem;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  font-size: 0.95rem;
-=======
 .field label {
   font-size: 0.875rem;
   font-weight: 600;
@@ -100,70 +44,16 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   font-size: 0.9rem;
->>>>>>> ui_dev
   font-family: inherit;
   outline: none;
   transition: border-color 0.15s;
   background: var(--color-white);
-<<<<<<< HEAD
-}
-
-=======
   color: var(--color-text);
 }
->>>>>>> ui_dev
 .field input:focus {
   border-color: var(--color-primary);
 }
 
-<<<<<<< HEAD
-.field input:disabled {
-  background: var(--color-bg);
-  color: var(--color-text-muted);
-  cursor: not-allowed;
-}
-
-.error {
-  padding: 0.8rem;
-  background: #fee2e2;
-  color: var(--color-danger);
-  border-radius: var(--radius);
-  font-size: 0.875rem;
-  border-left: 4px solid var(--color-danger);
-}
-
-.hint {
-  font-size: 0.8rem;
-  color: var(--color-text-muted);
-  background: var(--color-bg);
-  padding: 0.6rem 0.8rem;
-  border-radius: var(--radius);
-  line-height: 1.5;
-}
-
-.hint strong {
-  color: var(--color-primary);
-  font-weight: 600;
-}
-
-.submitBtn {
-  padding: 0.8rem;
-  background: var(--color-primary);
-  color: white;
-  border-radius: var(--radius);
-  font-size: 1rem;
-  font-weight: 700;
-  transition: background 0.15s;
-  margin-top: 0.5rem;
-}
-
-.submitBtn:hover:not(:disabled) {
-  background: var(--color-primary-dark);
-}
-
-.submitBtn:disabled {
-  background: var(--color-text-muted);
-=======
 .btn {
   padding: 0.75rem;
   background: var(--color-primary);
@@ -178,48 +68,10 @@
 }
 .btn:disabled {
   opacity: 0.6;
->>>>>>> ui_dev
   cursor: not-allowed;
 }
 
 .footer {
-<<<<<<< HEAD
-  text-align: center;
-  border-top: 1px solid var(--color-border);
-  padding-top: 1rem;
-}
-
-.footer p {
-  font-size: 0.9rem;
-  color: var(--color-text-muted);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-  flex-wrap: wrap;
-}
-
-.toggleBtn {
-  background: none;
-  border: none;
-  color: var(--color-primary);
-  font-weight: 700;
-  cursor: pointer;
-  padding: 0;
-  font-size: 0.9rem;
-  text-decoration: underline;
-  transition: color 0.15s;
-}
-
-.toggleBtn:hover:not(:disabled) {
-  color: var(--color-primary-dark);
-}
-
-.toggleBtn:disabled {
-  color: var(--color-text-muted);
-  cursor: not-allowed;
-  text-decoration: none;
-=======
   font-size: 0.875rem;
   color: var(--color-text-muted);
   text-align: center;
@@ -227,5 +79,4 @@
 .footer a {
   color: var(--color-primary);
   font-weight: 600;
->>>>>>> ui_dev
 }

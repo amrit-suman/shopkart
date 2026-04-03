@@ -1,17 +1,23 @@
 // frontend/src/components/layout/Navbar.jsx
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useCart } from "../../hooks/useCart.js";
-<<<<<<< HEAD
-import { useAuth } from "../../hooks/useAuth.js";
-=======
 import { useTheme } from "../../context/ThemeContext.jsx";
->>>>>>> ui_dev
 import styles from "./Navbar.module.css";
 import { useAuth } from "../../hooks/useAuth.js";
 
 function SunIcon() {
   return (
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
       <circle cx="12" cy="12" r="5" />
       <line x1="12" y1="1" x2="12" y2="3" />
       <line x1="12" y1="21" x2="12" y2="23" />
@@ -27,7 +33,17 @@ function SunIcon() {
 
 function MoonIcon() {
   return (
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
       <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
     </svg>
   );
@@ -35,7 +51,17 @@ function MoonIcon() {
 
 function CartIcon() {
   return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <svg
+      width="22"
+      height="22"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
       <circle cx="9" cy="21" r="1" />
       <circle cx="20" cy="21" r="1" />
       <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
@@ -46,21 +72,11 @@ function CartIcon() {
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001";
 
 export default function Navbar() {
-<<<<<<< HEAD
-  const { cartCount } = useCart();
-  const { user, logout } = useAuth();
-=======
   const { cartCount, resetCart } = useCart();
   const { user, logout } = useAuth();
   const { theme, toggleTheme } = useTheme();
->>>>>>> ui_dev
   const navigate = useNavigate();
   const location = useLocation();
-
-  const handleLogout = () => {
-    logout();
-    resetCart();
-  };
 
   const avatarSrc = user?.avatar
     ? user.avatar.startsWith("http")
@@ -89,7 +105,11 @@ export default function Navbar() {
                 aria-label="My profile"
               >
                 {avatarSrc ? (
-                  <img src={avatarSrc} alt={user.name} className={styles.navAvatar} />
+                  <img
+                    src={avatarSrc}
+                    alt={user.name}
+                    className={styles.navAvatar}
+                  />
                 ) : (
                   <span className={styles.navAvatarFallback}>
                     {user.name[0].toUpperCase()}
@@ -99,7 +119,10 @@ export default function Navbar() {
                   {user.name.split(" ")[0]}
                 </span>
               </button>
-              <button className={styles.authBtn} onClick={() => navigate("/orders")}>
+              <button
+                className={styles.authBtn}
+                onClick={() => navigate("/orders")}
+              >
                 Orders
               </button>
               <button className={styles.authBtn} onClick={handleLogout}>
